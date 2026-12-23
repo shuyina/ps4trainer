@@ -1,0 +1,600 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1">
+  <title>WebKitty — Cyberpunk Neon</title>
+  <meta name="description"
+    content="WebKitty is a user-friendly, feature-rich PS4 exploit host for 4.50-5.07 & 6.00 - 14.04." />
+  <meta name="author" content="ArabPixel">
+  <link rel="stylesheet" id="main-stylesheet" href="">
+  <link rel="stylesheet" id="color-stylesheet" href="">
+  <style>
+    :root {
+      --bg-dark: #06080e;
+      --bg-panel: #0c1220;
+      --bg-card: #101729;
+      --neon-cyan: #00f0ff;
+      --neon-pink: #ff007f;
+      --neon-yellow: #fcee0a;
+      --neon-green: #00ff9d;
+      --text-main: #e8f0ff;
+      --text-muted: #8fa3c4;
+      --border-dim: #1d2c48;
+    }
+
+    * { box-sizing: border-box; }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      min-height: 100%;
+      background-color: var(--bg-dark);
+      background-image:
+        radial-gradient(circle at 18% 15%, rgba(0, 240, 255, 0.11), transparent 36%),
+        radial-gradient(circle at 82% 20%, rgba(255, 0, 127, 0.10), transparent 36%),
+        linear-gradient(rgba(0, 240, 255, 0.035) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(0, 240, 255, 0.035) 1px, transparent 1px);
+      background-size: 100% 100%, 100% 100%, 32px 32px, 32px 32px;
+      color: var(--text-main);
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    }
+
+    .hidden { display: none !important; }
+
+    .mainContainer {
+      max-width: 1380px;
+      margin: 0 auto;
+      padding: 20px;
+    }
+
+    #initial-screen {
+      position: relative;
+      min-height: 92vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 72px 20px 64px;
+      text-align: center;
+      gap: 14px;
+    }
+
+    #initial-screen > header {
+      position: absolute;
+      top: 16px;
+      left: 16px;
+      right: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      z-index: 10;
+    }
+
+    #initial-screen > header > div {
+      display: flex;
+      gap: 8px;
+      align-items: center;
+    }
+
+    .settings-btn, .about-btn, .theme-btn, #updateCache {
+      cursor: pointer;
+      background: var(--bg-panel);
+      color: var(--neon-cyan);
+      border: 1px solid rgba(0, 240, 255, 0.45);
+      border-radius: 8px;
+      padding: 8px 11px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 0.85rem;
+      box-shadow: 0 0 12px rgba(0, 240, 255, 0.14);
+      transition: all 0.15s ease;
+    }
+    .settings-btn:hover, .about-btn:hover, .theme-btn:hover, #updateCache:hover {
+      background: var(--neon-cyan);
+      color: #05080f;
+      box-shadow: 0 0 18px rgba(0, 240, 255, 0.65);
+    }
+
+    #pslogo {
+      background: transparent;
+      border: none;
+      cursor: pointer;
+      padding: 0;
+    }
+
+    #ps-logo-container {
+      width: 196px;
+      height: 196px;
+      border-radius: 999px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: radial-gradient(circle, rgba(0, 240, 255, 0.14), rgba(12, 18, 32, 0.92) 70%);
+      border: 2px solid var(--neon-cyan);
+      box-shadow: 0 0 28px rgba(0, 240, 255, 0.38), inset 0 0 20px rgba(255, 0, 127, 0.2);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    #ps-logo-container:hover {
+      transform: scale(1.03);
+      border-color: var(--neon-pink);
+      box-shadow: 0 0 36px rgba(255, 0, 127, 0.55), 0 0 22px rgba(0, 240, 255, 0.45);
+    }
+    #ps-logo {
+      width: 112px;
+      height: 112px;
+      fill: var(--neon-cyan);
+      filter: drop-shadow(0 0 12px rgba(0, 240, 255, 0.8));
+    }
+
+    #click-to-start-text {
+      color: var(--neon-yellow);
+      font-size: 1.15rem;
+      font-weight: 800;
+      letter-spacing: 0.6px;
+      text-shadow: 0 0 10px rgba(252, 238, 10, 0.45);
+      margin: 4px 0 0;
+    }
+
+    .compatibilityMessage p {
+      margin: 4px 0;
+      font-size: 1.05rem;
+      color: var(--text-muted);
+    }
+    #PS4FW {
+      color: #ff4d79 !important;
+      font-weight: 700;
+      text-shadow: 0 0 10px rgba(255, 77, 121, 0.45);
+    }
+
+    #choosejb-initial {
+      background: var(--bg-panel);
+      border: 1px solid rgba(0, 240, 255, 0.35);
+      border-radius: 12px;
+      padding: 20px 26px;
+      box-shadow: 0 0 24px rgba(0, 240, 255, 0.14), inset 0 0 16px rgba(255, 0, 127, 0.06);
+      width: 100%;
+      max-width: 560px;
+    }
+    #choosejb-initial h3 {
+      margin: 0 0 14px;
+      color: var(--neon-yellow);
+      font-size: 1.15rem;
+      letter-spacing: 0.5px;
+    }
+    #choosejb-initial .flex {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+    }
+
+    #choosejb-initial label, #henSelection label {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 9px 16px;
+      border-radius: 8px;
+      background: #121b30;
+      border: 1px solid var(--border-dim);
+      cursor: pointer;
+      font-weight: 700;
+      transition: all 0.15s ease;
+    }
+    #choosejb-initial label:hover, #henSelection label:hover {
+      border-color: var(--neon-cyan);
+      box-shadow: 0 0 12px rgba(0, 240, 255, 0.3);
+    }
+    #choosejb-initial input[type="radio"], #henSelection input[type="radio"] {
+      accent-color: var(--neon-pink);
+      width: 16px;
+      height: 16px;
+      margin: 0;
+    }
+
+    #scrollDown {
+      position: absolute;
+      bottom: 14px;
+      background: transparent;
+      border: none;
+      color: var(--neon-cyan);
+      cursor: pointer;
+      filter: drop-shadow(0 0 8px rgba(0, 240, 255, 0.7));
+    }
+
+    #exploit-main-screen {
+      margin-top: 24px;
+      width: 100%;
+    }
+    #exploitContainer {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 18px;
+      align-items: stretch;
+    }
+    @media (max-width: 960px) {
+      #exploitContainer { grid-template-columns: 1fr; }
+    }
+
+    #exploit-status-panel, #payloadsSection {
+      background: var(--bg-panel);
+      border: 1px solid rgba(0, 240, 255, 0.38);
+      border-radius: 12px;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      box-shadow: 0 0 22px rgba(0, 240, 255, 0.12);
+    }
+
+    #exploit-status-panel > div:first-child {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 12px;
+    }
+    #state, #payloads-section-title {
+      margin: 0;
+      font-size: 1.3rem;
+      font-weight: 800;
+      color: var(--neon-yellow);
+      text-shadow: 0 0 10px rgba(252, 238, 10, 0.35);
+    }
+    #successRate {
+      background: transparent;
+      border: none;
+      color: var(--neon-cyan);
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    #DebugConsole {
+      flex: 1 1 auto;
+      min-height: 360px;
+      background: #04070f;
+      border: 1px solid rgba(0, 240, 255, 0.3);
+      border-radius: 10px;
+      padding: 16px;
+      margin-bottom: 16px;
+      overflow-y: auto;
+      font-family: ui-monospace, Consolas, monospace;
+      color: var(--neon-green);
+      box-shadow: inset 0 0 18px rgba(0, 240, 255, 0.08);
+    }
+    #console { margin: 0; white-space: pre-wrap; }
+
+    #henSelection {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+
+    #exploitRun {
+      width: 100%;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 13px 18px;
+      border-radius: 9px;
+      border: 1px solid var(--neon-pink);
+      background: linear-gradient(90deg, rgba(255, 0, 127, 0.25), rgba(0, 240, 255, 0.22));
+      color: #fff;
+      font-weight: 800;
+      font-size: 1rem;
+      box-shadow: 0 0 20px rgba(255, 0, 127, 0.35);
+    }
+    #exploitRun:hover {
+      background: linear-gradient(90deg, var(--neon-pink), var(--neon-cyan));
+      color: #05080f;
+    }
+
+    #default-tab {
+      list-style: none;
+      display: flex;
+      justify-content: space-around;
+      gap: 8px;
+      padding: 0;
+      margin: 0 0 14px;
+      border-bottom: 1px solid var(--border-dim);
+    }
+    #default-tab li { flex: 1; }
+    #default-tab button {
+      width: 100%;
+      cursor: pointer;
+      background: transparent;
+      color: var(--text-muted);
+      border: none;
+      border-bottom: 2px solid transparent;
+      padding: 12px 10px;
+      font-weight: 700;
+      font-size: 0.92rem;
+    }
+    #default-tab button[aria-selected="true"],
+    #default-tab button:hover {
+      color: var(--neon-cyan);
+      border-bottom-color: var(--neon-pink);
+      text-shadow: 0 0 10px rgba(0, 240, 255, 0.55);
+    }
+
+    #payloadsGrid {
+      max-height: 500px;
+      overflow-y: auto;
+      padding-right: 4px;
+    }
+    .payload-card { margin-bottom: 12px; }
+    .payloadContainer {
+      width: 100%;
+      cursor: pointer;
+      background: var(--bg-card);
+      border: 1px solid var(--border-dim);
+      border-radius: 12px;
+      padding: 18px;
+      text-align: left;
+      color: var(--text-main);
+      transition: all 0.15s ease;
+    }
+    .payloadContainer:hover {
+      border-color: var(--neon-cyan);
+      box-shadow: 0 0 18px rgba(0, 240, 255, 0.28), inset 0 0 12px rgba(255, 0, 127, 0.08);
+    }
+    .payloadContainer h3 { margin: 0 0 2px; color: #fff; font-size: 1.05rem; }
+    .payloadContainer p { margin: 4px 0; color: var(--text-muted); font-size: 0.86rem; }
+    .payloadContainer span[class*="category-"] {
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-size: 0.75rem;
+      font-weight: 700;
+      color: var(--neon-green);
+      border: 1px solid rgba(0, 255, 157, 0.45);
+      background: rgba(0, 255, 157, 0.12);
+    }
+
+    [id$="-popup-overlay"] {
+      position: fixed;
+      inset: 0;
+      z-index: 50;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      background: rgba(4, 6, 12, 0.78);
+      backdrop-filter: blur(4px);
+    }
+    [id$="-popup"] {
+      background: var(--bg-panel);
+      border: 1px solid var(--neon-cyan);
+      border-radius: 12px;
+      padding: 22px;
+      width: 100%;
+      max-width: 520px;
+      max-height: 90vh;
+      overflow-y: auto;
+      box-shadow: 0 0 30px rgba(0, 240, 255, 0.28);
+    }
+    [id$="-popup"] button {
+      cursor: pointer;
+      background: var(--neon-cyan);
+      color: #05080f;
+      border: none;
+      border-radius: 8px;
+      padding: 10px 14px;
+      font-weight: 800;
+    }
+  </style>
+  <script>
+    window.DISABLE_EXTERNAL_CSS = true;
+    var rtlLangs = ["ar", "fa"];
+    document.dir = rtlLangs.indexOf(localStorage.getItem('language')) !== -1 ? "rtl" : "ltr";
+  </script>
+</head>
+
+<body>
+  <main class="mainContainer">
+    <section id="initial-screen">
+      <header>
+        <div>
+          <button onclick="settingsPopup()" class="settings-btn" title="Settings">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 16 16">
+              <path d="M8 4.754a3.246 3.246 0 1 0 0 6.492 3.246 3.246 0 0 0 0-6.492zM5.754 8a2.246 2.246 0 1 1 4.492 0 2.246 2.246 0 0 1-4.492 0z" />
+              <path d="M9.796 1.343c-.527-1.79-3.065-1.79-3.592 0l-.094.319a.873.873 0 0 1-1.255.52l-.292-.16c-1.64-.892-3.433.902-2.54 2.541l.159.292a.873.873 0 0 1-.52 1.255l-.319.094c-1.79.527-1.79 3.065 0 3.592l.319.094a.873.873 0 0 1 .52 1.255l-.16.292c-.892 1.64.901 3.434 2.541 2.54l.292-.159a.873.873 0 0 1 1.255.52l.094.319c.527 1.79 3.065 1.79 3.592 0l.094-.319a.873.873 0 0 1 1.255-.52l.292.16c1.64.893 3.434-.902 2.54-2.541l-.159-.292a.873.873 0 0 1 .52-1.255l.319-.094c1.79-.527 1.79-3.065 0-3.592l-.319-.094a.873.873 0 0 1-.52-1.255l.16-.292c.893-1.64-.902-3.433-2.541-2.54l-.292.159a.873.873 0 0 1-1.255-.52l-.094-.319zm-2.633.283c.246-.835 1.428-.835 1.674 0l.094.319a1.873 1.873 0 0 0 2.693 1.115l.291-.16c.764-.415 1.6.42 1.184 1.185l-.159.292a1.873 1.873 0 0 0 1.116 2.692l.318.094c.835.246.835 1.428 0 1.674l-.319.094a1.873 1.873 0 0 0-1.115 2.693l.16.291c.415.764-.42 1.6-1.185 1.184l-.291-.159a1.873 1.873 0 0 0-2.693 1.116l-.094.318c-.246.835-1.428.835-1.674 0l-.094-.319a1.873 1.873 0 0 0-2.692-1.115l-.292.16c-.764.415-1.6-.42-1.184-1.185l.159-.291A1.873 1.873 0 0 0 1.945 8.93l-.319-.094c-.835-.246-.835-1.428 0-1.674l.319-.094A1.873 1.873 0 0 0 3.06 4.377l-.16-.292c-.415-.764.42-1.6 1.185-1.184l.292.159a1.873 1.873 0 0 0 2.692-1.115l.094-.319z" />
+            </svg>
+          </button>
+          <button onclick="aboutPopup()" class="about-btn" title="About">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 512 512">
+              <path d="M256,56C145.72,56,56,145.72,56,256s89.72,200,200,200,200-89.72,200-200S366.28,56,256,56Zm0,82a26,26,0,1,1-26,26A26,26,0,0,1,256,138Zm64,226H200V332h44V244H212V212h64V332h44Z" />
+            </svg>
+          </button>
+          <button onclick="themePopup()" class="theme-btn" title="Theme Customization">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="13.5" cy="6.5" r=".5" fill="currentColor" />
+              <circle cx="17.5" cy="10.5" r=".5" fill="currentColor" />
+              <circle cx="8.5" cy="7.5" r=".5" fill="currentColor" />
+              <circle cx="6.5" cy="12.5" r=".5" fill="currentColor" />
+              <path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.92 0 1.7-.71 1.7-1.63 0-.44-.17-.85-.45-1.16-.27-.3-.43-.71-.43-1.15 0-.92.75-1.66 1.67-1.66h2.24c2.8 0 5.07-2.27 5.07-5.07 0-5.25-4.38-9.33-9.7-9.33z" />
+            </svg>
+          </button>
+        </div>
+        <button id="updateCache">Update Cache</button>
+      </header>
+
+      <button id="pslogo">
+        <div id="ps-logo-container">
+          <svg id="ps-logo" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+            <path d="M0.69116 21.9548C-0.506476 22.7935 -0.284724 24.2384 2.44769 25.1419C5.18011 26.0455 8.35603 26.2323 11.1505 25.729C11.0707 25.729 11.3102 25.729 11.1505 25.729V22.8774L8.43588 23.8C7.39792 24.1355 6.35997 24.2194 5.32202 23.9677C4.5236 23.7161 4.68328 23.2129 5.64139 22.7935L11.1505 20.7806V17.6774L3.48565 20.4452C2.52754 20.7806 1.56943 21.2839 0.69116 21.9548ZM19.2146 9.37419V17.5097C22.4881 19.1871 25.0431 17.5097 25.0431 13.1484C25.0431 8.70323 23.5261 6.69032 19.1348 5.09677C16.8193 4.25806 14.4241 3.50323 12.0288 3V27.2387L17.6178 29V8.61935C17.6178 7.69677 17.6178 7.02581 18.2565 7.27742C19.1348 7.52903 19.2146 8.45161 19.2146 9.37419ZM29.5941 20.0258C27.2787 19.1871 24.8036 18.8516 22.4083 19.1032C21.0779 19.1906 19.8294 19.5869 18.5759 20.0258V23.2968L23.7656 21.2839C24.8036 20.9484 25.8415 20.8645 26.8795 21.1161C27.6779 21.3677 27.5182 21.871 26.5601 22.2903L18.5759 25.3935V28.5806L29.5941 24.3032C30.3925 23.9677 31.1111 23.5484 31.7499 22.8774C32.3088 22.0387 32.0692 20.8645 29.5941 20.0258Z" />
+          </svg>
+        </div>
+      </button>
+
+      <h3 id="click-to-start-text">Click to start</h3>
+      <button onclick="clearInterval(autoJbInterval);" class="hidden" id="stopAutoJb">Stop Auto Jailbreak</button>
+
+      <div class="compatibilityMessage">
+        <p id="PS4FW">-</p>
+        <p id="exploitChainLabel">-</p>
+      </div>
+
+      <div id="choosejb-initial">
+        <h3>Choose your HEN flavor</h3>
+        <div class="flex">
+          <label id="goldhen-label-initial">
+            <input type="radio" name="hen" value="GoldHEN" onchange="saveJbFlavor(this.name, this.value)">
+            <span>GoldHEN</span>
+          </label>
+          <label id="PS4HEN-label-initial">
+            <input type="radio" name="hen" value="PS4HEN" onchange="saveJbFlavor(this.name, this.value)">
+            <span>PS4HEN</span>
+          </label>
+          <label id="nexHEN-label-initial">
+            <input type="radio" name="hen" value="nexHEN" onchange="saveJbFlavor(this.name, this.value)">
+            <span>nexHEN</span>
+          </label>
+        </div>
+      </div>
+
+      <button id="scrollDown" onclick="document.getElementById('exploit-main-screen').scrollIntoView({behavior:'smooth'});">
+        <svg xmlns="http://www.w3.org/2000/svg" width="30" fill="currentColor" viewBox="0 0 512 512">
+          <polyline points="112 184 256 328 400 184"></polyline>
+        </svg>
+      </button>
+    </section>
+
+    <section id="exploit-main-screen">
+      <div id="exploitContainer">
+        <div id="exploit-status-panel">
+          <div>
+            <h2 id="state">Exploit status</h2>
+            <button id="successRate" onclick="clearStats()">Success Rate: - (0/0)</button>
+          </div>
+          <div id="DebugConsole" dir="ltr">
+            <pre id="console"><center>Waiting for user action</center></pre>
+          </div>
+          <div id="henSelection">
+            <label id="goldhen-label-exploit">
+              <input type="radio" name="hen2" value="GoldHEN" onchange="saveJbFlavor(this.name, this.value)">
+              <span>GoldHEN</span>
+            </label>
+            <label id="PS4HEN-label-exploit">
+              <input type="radio" name="hen2" value="PS4HEN" onchange="saveJbFlavor(this.name, this.value)">
+              <span>PS4HEN</span>
+            </label>
+            <label id="nexHEN-label-exploit">
+              <input type="radio" name="hen2" value="nexHEN" onchange="saveJbFlavor(this.name, this.value)">
+              <span>nexHEN</span>
+            </label>
+          </div>
+          <div id="exploitActions">
+            <button id="exploitRun">
+              <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="currentColor" viewBox="0 0 16 16">
+                <path d="M10.804 8 5 4.633v6.734L10.804 8zm.792-.696a.802.802 0 0 1 0 1.392l-6.363 3.692C4.713 12.69 4 12.345 4 11.692V4.308c0-.653.713-.998 1.233-.696l6.363 3.692z" />
+              </svg>
+              <span id="exploitRunLabel">Click to start</span>
+            </button>
+            <button id="autoJbTempStop" class="hidden">Pause Auto-Jailbreak Retries</button>
+          </div>
+        </div>
+
+        <div id="payloadsSection">
+          <div>
+            <h2 id="payloads-section-title">Payloads</h2>
+            <header class="hidden" id="header2"></header>
+            <input type="text" id="ps4IpInput" class="hidden" placeholder="PS4 IP Address">
+            <select id="ps4FwSelect" class="hidden">
+              <option selected hidden>PS4 FW</option>
+              <option value="5.05">5.05</option>
+              <option value="6.72">6.72</option>
+              <option value="9.00">9.00</option>
+              <option value="11.00">11.00</option>
+              <option value="14.04">14.04</option>
+            </select>
+          </div>
+
+          <ul id="default-tab" role="tablist">
+            <li><button id="tools-tab" type="button" role="tab" aria-selected="true">Tools</button></li>
+            <li><button id="homebrew-tab" type="button" role="tab" aria-selected="false">Homebrew</button></li>
+            <li><button id="linux-tab" type="button" role="tab" aria-selected="false">Linux</button></li>
+            <li id="advancedPayloadsTab" class="hidden"><button id="advanced-tab" type="button" role="tab">Advanced</button></li>
+            <li id="customPayloadsTab" class="hidden"><button id="custom-tab" type="button" role="tab">Custom</button></li>
+          </ul>
+
+          <div id="payloadsGrid">
+            <div id="default-tab-content">
+              <div id="tools" role="tabpanel"></div>
+              <div id="homebrew" class="hidden" role="tabpanel"></div>
+              <div id="linux" class="hidden" role="tabpanel"></div>
+              <div id="advanced" class="hidden" role="tabpanel"></div>
+              <div id="custom" class="hidden" role="tabpanel">
+                <input type="file" id="customPayloadInput" accept=".bin,.elf">
+                <button id="sendCustomPayloadBtn" onclick="Loadpayloads('custom')">Send</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="about-popup-overlay" class="hidden"><div id="about-popup"><h2>About WebKitty</h2><p>Version: 2.0</p><button onclick="aboutPopup()">Close</button></div></div>
+  <div id="settings-popup-overlay" class="hidden"><div id="settings-popup"><h2>WebKitty settings</h2><div id="chooseGoldHEN"></div><div id="chooseExploitChain"></div><div id="advancedPayloads"></div><button id="scanPayLoader" class="hidden"></button><button id="shutdownServerBtn" class="hidden"></button><button onclick="settingsPopup()">Close</button></div></div>
+  <div id="theme-popup-overlay" class="hidden"><div id="theme-popup"><h2>Customization Settings</h2><div id="chooselang"></div><div id="chooseTheme"><div id="layouts"></div><div id="colors"></div></div><button onclick="themePopup()">Close</button></div></div>
+  <div id="choose-fanThreshold-overlay" class="hidden"><div id="choose-fanThreshold"><h2>Fan Threshold</h2><button onclick="chooseFanThreshold()">Close</button></div></div>
+
+  <script src="./include/js/storage.js"></script>
+  <script src="./include/js/testMode.js"></script>
+  <script src="./include/js/firmware.js"></script>
+  <script src="./include/js/utilities.js"></script>
+  <script src="./include/js/HENs.js"></script>
+  <script src="./include/js/checkFw.js"></script>
+  <script src="./include/js/jailbreak.js"></script>
+  <script src="./include/js/initial.js"></script>
+  <script src="./include/js/cache.js"></script>
+  <script src="./include/js/deliverPayload.js"></script>
+  <script src="./include/js/payloadsList.js"></script>
+  <script src="./include/js/design.js"></script>
+  <script src="./include/js/language.js"></script>
+  <script src="./include/js/autoJbRetry.js"></script>
+  <script src="./include/js/events.js"></script>
+  <script src="./include/js/payloadsHandler.js"></script>
+  <script>
+    (function () {
+      var origJbSuccess = window.jailbreakSuccess;
+      if (typeof origJbSuccess === 'function') {
+        window.jailbreakSuccess = function () {
+          origJbSuccess.apply(this, arguments);
+          try {
+            sessionStorage.setItem('jbDone', '1');
+            if (window.parent && window.parent !== window) {
+              window.parent.postMessage({ type: 'JB_DONE' }, '*');
+            }
+            if (window.opener && !window.opener.closed) {
+              window.opener.postMessage({ type: 'JB_DONE' }, '*');
+            }
+          } catch (_) {}
+        };
+      }
+    })();
+
+    if ('serviceWorker' in navigator && location.protocol === 'https:') {
+      window.addEventListener('load', function () {
+        navigator.serviceWorker.register('../sw.js', { scope: '../' }).then(function (reg) {
+          reg.update();
+          if (reg.active) reg.active.postMessage({ type: 'CHECK_UPDATE' });
+        }).catch(function () {});
+      });
+    }
+
+    document.addEventListener('DOMContentLoaded', function () {
+      if (window.abortLoading) return;
+      if (typeof loadSettings === 'function') loadSettings();
+    });
+  </script>
+</body>
+
+</html>

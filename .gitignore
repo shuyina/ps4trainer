@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.log
+audit_report.txt
+.DS_Store
+Thumbs.db

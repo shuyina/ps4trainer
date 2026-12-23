@@ -1,0 +1,2071 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HEN CHEATS x NIGHT KING PS4 TRAINER</title>
+  <style>
+    :root {
+      --bg-dark: #06080e;
+      --bg-panel: #0d121f;
+      --bg-card: #111829;
+      --neon-yellow: #fcee0a;
+      --neon-pink: #ff007f;
+      --neon-blue: #00f0ff;
+      --neon-green: #00ff9d;
+      --text-main: #e8f0ff;
+      --text-muted: #7b8ba8;
+      --border-dim: #1e2b45;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background-color: var(--bg-dark);
+      background-image:
+        radial-gradient(circle at 15% 15%, rgba(255, 0, 127, 0.08), transparent 35%),
+        radial-gradient(circle at 85% 20%, rgba(0, 240, 255, 0.08), transparent 35%),
+        linear-gradient(rgba(0, 240, 255, 0.03) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(0, 240, 255, 0.03) 1px, transparent 1px);
+      background-size: 100% 100%, 100% 100%, 32px 32px, 32px 32px;
+      color: var(--text-main);
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+      min-height: 100vh;
+      padding: 16px;
+    }
+
+    .cyber-header {
+      text-align: center;
+      padding: 18px 16px;
+      border: 1px solid rgba(0, 240, 255, 0.35);
+      background: linear-gradient(180deg, rgba(13, 18, 31, 0.95), rgba(6, 8, 14, 0.95));
+      box-shadow: 0 0 22px rgba(0, 240, 255, 0.12), inset 0 0 15px rgba(255, 0, 127, 0.06);
+      border-radius: 10px;
+      margin-bottom: 14px;
+    }
+
+    .cyber-title {
+      font-size: clamp(1.35rem, 2.6vw, 2.1rem);
+      font-weight: 900;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--neon-yellow);
+      text-shadow: 0 0 10px rgba(252, 238, 10, 0.55), 2px 2px 0px var(--neon-pink);
+    }
+
+    .cyber-subtitle {
+      font-size: 0.85rem;
+      color: var(--neon-blue);
+      margin-top: 4px;
+      letter-spacing: 1px;
+    }
+
+    .hud-bar {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+
+    .hud-box {
+      background: var(--bg-panel);
+      border: 1px solid var(--border-dim);
+      border-left: 3px solid var(--neon-blue);
+      border-radius: 6px;
+      padding: 10px 12px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 4px;
+    }
+    .hud-box.pink { border-left-color: var(--neon-pink); }
+    .hud-box.yellow { border-left-color: var(--neon-yellow); }
+
+    .hud-label {
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: var(--text-muted);
+    }
+
+    .hud-value {
+      font-size: 0.9rem;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      display: inline-block;
+      background: #ff3b5c;
+      box-shadow: 0 0 8px #ff3b5c;
+    }
+    .dot.ok {
+      background: var(--neon-green);
+      box-shadow: 0 0 8px var(--neon-green);
+    }
+
+    input[type="text"], select {
+      background: #080c16;
+      border: 1px solid var(--border-dim);
+      color: var(--text-main);
+      padding: 7px 10px;
+      border-radius: 5px;
+      font-size: 0.85rem;
+      outline: none;
+    }
+    input[type="text"]:focus, select:focus {
+      border-color: var(--neon-yellow);
+      box-shadow: 0 0 8px rgba(252, 238, 10, 0.3);
+    }
+
+    .btn {
+      cursor: pointer;
+      border: 1px solid var(--neon-blue);
+      background: rgba(0, 240, 255, 0.08);
+      color: var(--neon-blue);
+      padding: 7px 12px;
+      border-radius: 5px;
+      font-weight: 700;
+      font-size: 0.79rem;
+      letter-spacing: 0.4px;
+      transition: all 0.15s ease;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+    .btn:hover, .btn:focus, .btn.active {
+      background: var(--neon-blue);
+      color: #05080f;
+      box-shadow: 0 0 12px rgba(0, 240, 255, 0.6);
+      outline: none;
+    }
+
+    .btn-pink {
+      border-color: var(--neon-pink);
+      background: rgba(255, 0, 127, 0.12);
+      color: #ff6eb5;
+    }
+    .btn-pink:hover, .btn-pink:focus, .btn-pink.active {
+      background: var(--neon-pink);
+      color: #fff;
+      box-shadow: 0 0 14px rgba(255, 0, 127, 0.7);
+    }
+
+    .btn-yellow {
+      border-color: var(--neon-yellow);
+      background: rgba(252, 238, 10, 0.1);
+      color: var(--neon-yellow);
+    }
+    .btn-yellow:hover, .btn-yellow:focus, .btn-yellow.active {
+      background: var(--neon-yellow);
+      color: #090b10;
+      box-shadow: 0 0 14px rgba(252, 238, 10, 0.7);
+    }
+
+    .btn-green {
+      border-color: var(--neon-green);
+      background: rgba(0, 255, 157, 0.12);
+      color: var(--neon-green);
+    }
+    .btn-green:hover, .btn-green:focus, .btn-green.active {
+      background: var(--neon-green);
+      color: #05110b;
+      box-shadow: 0 0 14px rgba(0, 255, 157, 0.65);
+    }
+
+    .toolbar-panel {
+      background: var(--bg-panel);
+      border: 1px solid var(--border-dim);
+      border-radius: 8px;
+      padding: 12px;
+      margin-bottom: 14px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .fw-group, .jb-group, .action-group {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 7px;
+    }
+
+    .group-tag {
+      font-size: 0.74rem;
+      font-weight: 800;
+      letter-spacing: 0.6px;
+      color: var(--neon-yellow);
+      margin-right: 2px;
+    }
+
+    .exploit-drawer {
+      display: none;
+      background: var(--bg-panel);
+      border: 1px solid var(--neon-green);
+      border-radius: 8px;
+      padding: 12px;
+      margin-bottom: 14px;
+    }
+    .exploit-drawer.open { display: block; }
+    .exploit-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 8px;
+      flex-wrap: wrap;
+    }
+    .exploit-frame {
+      width: 100%;
+      height: 460px;
+      border: 1px solid var(--border-dim);
+      border-radius: 6px;
+      background: #04060b;
+    }
+
+    .telemetry-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(195px, 1fr));
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+
+    .tele-card {
+      background: linear-gradient(150deg, #0e1526, #090d18);
+      border: 1px solid var(--border-dim);
+      border-radius: 7px;
+      padding: 10px 12px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .tele-card:hover { transform: translateY(-1px); border-color: var(--neon-blue); }
+    .tele-card.active-filter {
+      border-color: var(--neon-yellow);
+      box-shadow: 0 0 14px rgba(252, 238, 10, 0.25);
+    }
+    .tele-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 0.72rem;
+      font-weight: 800;
+      letter-spacing: 0.8px;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      margin-bottom: 4px;
+    }
+    .tele-main { font-size: 1.18rem; font-weight: 900; color: #fff; }
+    .tele-sub { font-size: 0.73rem; color: #94a3b8; margin-top: 3px; }
+
+    .search-panel {
+      background: var(--bg-panel);
+      border: 1px solid rgba(252, 238, 10, 0.35);
+      border-radius: 8px;
+      padding: 14px;
+      margin-bottom: 16px;
+    }
+
+    .search-row { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 12px; }
+
+    .search-input {
+      flex: 1;
+      min-width: 240px;
+      font-size: 0.95rem !important;
+      padding: 10px 14px !important;
+      border-color: rgba(252, 238, 10, 0.5) !important;
+    }
+
+    .stats-strip {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .filter-pills { display: flex; flex-wrap: wrap; gap: 6px; }
+
+    .live-filter-summary {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      background: rgba(0, 240, 255, 0.06);
+      border: 1px solid rgba(0, 240, 255, 0.2);
+      padding: 5px 10px;
+      border-radius: 5px;
+    }
+    .live-filter-summary b { color: var(--neon-yellow); }
+
+    .cache-progress-wrap {
+      display: none;
+      margin-top: 10px;
+      background: #060912;
+      border: 1px solid var(--neon-blue);
+      border-radius: 5px;
+      overflow: hidden;
+      height: 20px;
+      position: relative;
+    }
+    .cache-progress-bar {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, var(--neon-pink), var(--neon-blue));
+      transition: width 0.2s;
+    }
+    .cache-progress-text {
+      position: absolute;
+      inset: 0;
+      font-size: 0.72rem;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      text-shadow: 0 1px 2px #000;
+    }
+
+    .workspace {
+      display: grid;
+      grid-template-columns: 1fr 420px;
+      gap: 16px;
+      align-items: start;
+    }
+    @media (max-width: 1024px) {
+      .workspace { grid-template-columns: 1fr; }
+    }
+
+    .games-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(295px, 1fr));
+      gap: 14px;
+    }
+
+    .game-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-dim);
+      border-radius: 8px;
+      padding: 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      transition: border-color 0.15s ease;
+    }
+    .game-card:hover { border-color: rgba(0, 240, 255, 0.5); }
+
+    .game-card.card-matched {
+      border: 2px solid var(--neon-yellow);
+      box-shadow:
+        0 0 18px rgba(252, 238, 10, 0.35),
+        0 0 28px rgba(255, 0, 127, 0.22),
+        inset 0 0 14px rgba(252, 238, 10, 0.08);
+      background: linear-gradient(160deg, #1a1830 0%, #0f172a 100%);
+    }
+
+    .match-banner {
+      background: linear-gradient(90deg, var(--neon-pink), #ff5500);
+      color: #fff;
+      font-size: 0.72rem;
+      font-weight: 800;
+      letter-spacing: 0.8px;
+      padding: 4px 8px;
+      border-radius: 4px;
+      text-transform: uppercase;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .mismatch-banner {
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px dashed #64748b;
+      color: #94a3b8;
+      font-size: 0.72rem;
+      font-weight: 600;
+      padding: 4px 8px;
+      border-radius: 4px;
+    }
+
+    .card-top { display: flex; gap: 12px; }
+
+    .cover-box {
+      width: 74px;
+      height: 96px;
+      border-radius: 6px;
+      background: linear-gradient(145deg, #151e36 0%, #090d19 60%, #230b26 100%);
+      border: 1px solid rgba(0, 240, 255, 0.35);
+      flex-shrink: 0;
+      overflow: hidden;
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .cover-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      position: relative;
+      z-index: 2;
+    }
+
+    .cyber-fallback-cover {
+      position: absolute;
+      inset: 0;
+      padding: 6px 5px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      align-items: center;
+      text-align: center;
+      background:
+        radial-gradient(circle at 80% 15%, rgba(255, 0, 127, 0.28), transparent 55%),
+        radial-gradient(circle at 20% 85%, rgba(0, 240, 255, 0.25), transparent 55%),
+        linear-gradient(160deg, #0d1528, #080b14);
+      z-index: 1;
+    }
+    .fb-plat {
+      font-size: 0.58rem;
+      font-weight: 900;
+      padding: 1px 5px;
+      border-radius: 3px;
+      letter-spacing: 0.8px;
+      background: rgba(0, 240, 255, 0.18);
+      color: var(--neon-blue);
+      border: 1px solid rgba(0, 240, 255, 0.45);
+    }
+    .fb-plat.ps5 {
+      background: rgba(255, 0, 127, 0.2);
+      color: #ff80bf;
+      border-color: rgba(255, 0, 127, 0.45);
+    }
+    .fb-title {
+      font-size: 0.62rem;
+      font-weight: 800;
+      color: var(--neon-yellow);
+      line-height: 1.2;
+      display: -webkit-box;
+      -webkit-line-clamp: 3;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+      word-break: break-word;
+    }
+    .fb-id { font-family: monospace; font-size: 0.56rem; color: #94a3b8; }
+
+    .card-meta { flex: 1; min-width: 0; }
+
+    .game-title {
+      font-size: 0.95rem;
+      font-weight: 800;
+      color: #fff;
+      line-height: 1.25;
+      margin-bottom: 5px;
+      display: flex;
+      justify-content: space-between;
+      gap: 6px;
+    }
+
+    .fav-btn {
+      background: none;
+      border: none;
+      cursor: pointer;
+      color: var(--text-muted);
+      padding: 2px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .fav-btn svg {
+      width: 18px;
+      height: 18px;
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 2.2;
+      transition: transform 0.15s ease, fill 0.15s ease, color 0.15s ease;
+    }
+    .fav-btn:hover svg { transform: scale(1.12); color: #ff80bf; }
+    .fav-btn.active {
+      color: var(--neon-pink);
+      filter: drop-shadow(0 0 6px rgba(255, 0, 127, 0.8));
+    }
+    .fav-btn.active svg { fill: var(--neon-pink); stroke: var(--neon-pink); }
+
+    .meta-tags-row { display: flex; align-items: center; gap: 5px; flex-wrap: wrap; margin-bottom: 5px; }
+
+    .plat-tag {
+      font-size: 0.66rem;
+      font-weight: 900;
+      padding: 2px 5px;
+      border-radius: 3px;
+      background: rgba(0, 240, 255, 0.14);
+      color: var(--neon-blue);
+      border: 1px solid rgba(0, 240, 255, 0.35);
+    }
+    .plat-tag.PS5 {
+      background: rgba(255, 0, 127, 0.15);
+      color: #ff7ab8;
+      border-color: rgba(255, 0, 127, 0.38);
+    }
+
+    .cusa-tag {
+      display: inline-block;
+      font-family: monospace;
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--neon-yellow);
+      background: rgba(252, 238, 10, 0.09);
+      padding: 2px 6px;
+      border-radius: 4px;
+    }
+
+    .card-counts-line { font-size: 0.72rem; color: #94a3b8; margin-bottom: 6px; }
+    .card-counts-line b { color: var(--neon-green); }
+
+    .fmt-badges { display: flex; gap: 4px; flex-wrap: wrap; }
+    .fmt-badge {
+      font-size: 0.63rem;
+      font-weight: 800;
+      padding: 2px 5px;
+      border-radius: 3px;
+      text-transform: uppercase;
+    }
+    .fmt-JSON { background: rgba(0, 240, 255, 0.18); color: var(--neon-blue); border: 1px solid rgba(0, 240, 255, 0.4); }
+    .fmt-SHN  { background: rgba(252, 238, 10, 0.18); color: var(--neon-yellow); border: 1px solid rgba(252, 238, 10, 0.4); }
+    .fmt-MC4  { background: rgba(255, 0, 127, 0.18); color: #ff6eb5; border: 1px solid rgba(255, 0, 127, 0.4); }
+
+    .versions-wrap {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      padding-top: 6px;
+      border-top: 1px solid rgba(255, 255, 255, 0.06);
+    }
+
+    .ver-pill {
+      cursor: pointer;
+      font-family: monospace;
+      font-size: 0.76rem;
+      font-weight: 700;
+      padding: 5px 8px;
+      border-radius: 4px;
+      background: #0a0f1c;
+      border: 1px solid #263452;
+      color: #cbd5e1;
+      transition: all 0.15s;
+    }
+    .ver-pill:hover { border-color: var(--neon-blue); color: #fff; }
+    .ver-pill.selected {
+      border-color: var(--neon-blue);
+      background: rgba(0, 240, 255, 0.18);
+      color: var(--neon-blue);
+    }
+    .ver-pill.ver-matched {
+      background: rgba(252, 238, 10, 0.22);
+      border: 1px solid var(--neon-yellow);
+      color: var(--neon-yellow);
+      box-shadow: 0 0 10px rgba(252, 238, 10, 0.45);
+    }
+    .ver-pill.ver-mismatch { opacity: 0.52; border-style: dashed; }
+    .ver-cnt { font-size: 0.67rem; color: var(--neon-green); margin-left: 3px; pointer-events: none; }
+
+    .injector-panel {
+      background: var(--bg-panel);
+      border: 1px solid var(--neon-blue);
+      box-shadow: 0 0 20px rgba(0, 240, 255, 0.1);
+      border-radius: 8px;
+      padding: 14px;
+      position: sticky;
+      top: 14px;
+    }
+
+    .injector-header {
+      border-bottom: 1px solid var(--border-dim);
+      padding-bottom: 10px;
+      margin-bottom: 10px;
+    }
+    .injector-title { font-size: 1rem; font-weight: 800; color: var(--neon-yellow); }
+    .injector-sub { font-size: 0.77rem; color: var(--text-muted); margin-top: 3px; }
+
+    .source-selector { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 10px; }
+
+    .cheat-list {
+      max-height: 400px;
+      overflow-y: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      padding-right: 4px;
+      margin-bottom: 12px;
+    }
+
+    .cheat-item {
+      background: #090d18;
+      border: 1px solid #1b2740;
+      border-radius: 6px;
+      padding: 9px 11px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .cheat-item.active {
+      border-color: var(--neon-pink);
+      box-shadow: inset 0 0 10px rgba(255, 0, 127, 0.18);
+    }
+
+    .cheat-name { font-size: 0.85rem; font-weight: 600; color: #f1f5f9; }
+    .cheat-meta { font-size: 0.7rem; color: var(--text-muted); font-family: monospace; }
+
+    .switch {
+      position: relative;
+      display: inline-block;
+      width: 44px;
+      height: 24px;
+      flex-shrink: 0;
+    }
+    .switch input { opacity: 0; width: 0; height: 0; }
+    .slider {
+      position: absolute;
+      cursor: pointer;
+      inset: 0;
+      background-color: #1e293b;
+      border: 1px solid #334155;
+      transition: .2s;
+      border-radius: 24px;
+    }
+    .slider:before {
+      position: absolute;
+      content: "";
+      height: 16px;
+      width: 16px;
+      left: 3px;
+      bottom: 3px;
+      background-color: #94a3b8;
+      transition: .2s;
+      border-radius: 50%;
+    }
+    input:checked + .slider {
+      background-color: rgba(255, 0, 127, 0.25);
+      border-color: var(--neon-pink);
+      box-shadow: 0 0 10px rgba(255, 0, 127, 0.5);
+    }
+    input:checked + .slider:before {
+      transform: translateX(20px);
+      background-color: var(--neon-yellow);
+    }
+
+    .console-box {
+      background: #04060b;
+      border: 1px solid #1a2438;
+      border-radius: 5px;
+      padding: 8px 10px;
+      font-family: monospace;
+      font-size: 0.73rem;
+      height: 125px;
+      overflow-y: auto;
+      color: #93c5fd;
+      line-height: 1.45;
+    }
+    .log-ok   { color: var(--neon-green); }
+    .log-warn { color: var(--neon-yellow); }
+    .log-err  { color: #ff4d6d; }
+  </style>
+</head>
+<body>
+
+  <header class="cyber-header">
+    <div class="cyber-title">HEN CHEATS x NIGHT KING PS4 TRAINER</div>
+    <div class="cyber-subtitle">
+      WebRTE Port 771 Auto-Detector • PSFree + Lapse Online • Local WebKitty • Full Format Telemetry
+    </div>
+  </header>
+
+  <section class="hud-bar">
+    <div class="hud-box">
+      <div class="hud-label">WebRTE Payload & PS4 IP (Port 771)</div>
+      <div class="hud-value">
+        <span id="rteDot" class="dot"></span>
+        <span id="rteStatusText">Disconnected</span>
+      </div>
+      <div style="display:flex; gap:6px; margin-top:4px;">
+        <input type="text" id="ps4IpInput" value="127.0.0.1" placeholder="IP PS4 (cth: 192.168.1.50)" style="width:145px;" />
+        <button type="button" class="btn" onclick="connectWebRTE()">Ping / Detect</button>
+      </div>
+    </div>
+
+    <div class="hud-box pink">
+      <div class="hud-label">Running Game ID & Installed Version</div>
+      <div class="hud-value" id="runningGameText" style="color:var(--neon-pink);">
+        None Running
+      </div>
+      <div style="display:flex; gap:6px; align-items:center; margin-top:4px;">
+        <label style="font-size:0.74rem; color:var(--text-muted);">Installed Ver:</label>
+        <input type="text" id="runningVerInput" placeholder="Auto / 01.00" style="width:92px;" onchange="manualVersionSync(this.value)" />
+        <button type="button" class="btn btn-pink active" id="autoPollBtn" onclick="toggleAutoPoll()">Auto: ON</button>
+      </div>
+    </div>
+
+    <div class="hud-box yellow">
+      <div class="hud-label">Offline Cache & Latest Update</div>
+      <div class="hud-value">
+        <span id="cacheStatusText" style="color:var(--neon-yellow);">Checking Cache...</span>
+      </div>
+      <div style="font-size:0.75rem; color:var(--text-muted); margin-top:4px;">
+        Latest Update: <b id="latestUpdateText" style="color:var(--neon-blue);">23.12.2026</b>
+      </div>
+    </div>
+  </section>
+
+  <section class="toolbar-panel">
+    <div class="fw-group">
+      <span class="group-tag">WEBRTE PAYLOAD:</span>
+      <button type="button" class="btn" onclick="sendWebrtePayload('505')">FW 5.05</button>
+      <button type="button" class="btn" onclick="sendWebrtePayload('672')">FW 6.72</button>
+      <button type="button" class="btn" onclick="sendWebrtePayload('702')">FW 7.02</button>
+      <button type="button" class="btn" onclick="sendWebrtePayload('755')">FW 7.55</button>
+      <button type="button" class="btn btn-yellow" onclick="sendWebrtePayload('900')">FW 9.00</button>
+      <button type="button" class="btn btn-pink" onclick="sendWebrtePayload('1100')">FW 11.00</button>
+      <input type="text" id="binPortInput" value="9090" title="GoldHEN BinLoader Port" style="width:62px;" placeholder="9090" />
+    </div>
+
+    <div class="jb-group">
+      <span class="group-tag">AUTO JAILBREAK (NO USB):</span>
+      <button type="button" class="btn btn-green" onclick="openLocalExploitRunner('psfree')">PSFree + Lapse</button>
+      <button type="button" class="btn" onclick="openLocalExploitRunner('webkitty')">WebKitty</button>
+    </div>
+
+    <div class="webrte-bar" style="display:flex;align-items:center;gap:8px;">
+      <button id="btnWebRTE" type="button" onclick="triggerWebRTE()"
+        style="background:#0ea5e9;color:#05080f;border:1px solid #38bdf8;border-radius:8px;padding:7px 14px;font-weight:800;cursor:pointer;">
+        WebRTE
+      </button>
+      <span id="webrteStatus" style="font-size:12px;color:#94a3b8;">Menunggu JB</span>
+    </div>
+
+    <div class="action-group">
+      <input type="file" id="folderPicker" webkitdirectory multiple accept=".json,.shn,.mc4" style="display:none" onchange="importLocalFiles(this.files)" />
+      <button type="button" class="btn" onclick="document.getElementById('folderPicker').click()">Import Folder</button>
+      <button type="button" class="btn" id="showAllBtn" onclick="showAllCheatsInDrawer()">Show All Cheats</button>
+      <button type="button" class="btn btn-yellow" onclick="cacheAllOffline()">Cache Semua Offline</button>
+    </div>
+
+    <div id="cacheProgressWrap" class="cache-progress-wrap" style="width:100%;">
+      <div id="cacheProgressBar" class="cache-progress-bar"></div>
+      <div id="cacheProgressText" class="cache-progress-text">0%</div>
+    </div>
+  </section>
+
+  <section id="exploitDrawer" class="exploit-drawer">
+    <div class="exploit-head">
+      <div>
+        <div id="exploitTitle" style="font-weight:800; color:var(--neon-green);">Local Exploit Runner</div>
+        <div id="exploitSub" style="font-size:0.75rem; color:var(--text-muted);"></div>
+      </div>
+      <div style="display:flex; gap:6px;">
+        <button type="button" class="btn" onclick="openExploitFullTab()">Buka Tab Penuh</button>
+        <button type="button" class="btn btn-pink" onclick="closeExploitRunner()">Tutup</button>
+      </div>
+    </div>
+    <iframe id="exploitFrame" class="exploit-frame" sandbox="allow-scripts allow-same-origin allow-forms allow-popups"></iframe>
+  </section>
+
+  <section class="telemetry-grid">
+    <div class="tele-card" id="cardFmtALL" onclick="quickFormatFilter('ALL')">
+      <div class="tele-head"><span>TOTAL GAME TITLES</span><span style="color:var(--neon-green);">ALL</span></div>
+      <div class="tele-main" id="teleTotalGames">0</div>
+      <div class="tele-sub" id="telePlatformSub">PS4: 0 • PS5: 0 • Covers: 0</div>
+    </div>
+
+    <div class="tele-card" id="cardFmtJSON" onclick="quickFormatFilter('JSON')">
+      <div class="tele-head"><span>FORMAT JSON</span><span class="fmt-badge fmt-JSON">JSON</span></div>
+      <div class="tele-main" id="teleJsonFiles" style="color:var(--neon-blue);">0 Fail</div>
+      <div class="tele-sub" id="teleJsonSub">0 Game Titles • 0 Cheat Mods</div>
+    </div>
+
+    <div class="tele-card" id="cardFmtSHN" onclick="quickFormatFilter('SHN')">
+      <div class="tele-head"><span>FORMAT SHN</span><span class="fmt-badge fmt-SHN">SHN</span></div>
+      <div class="tele-main" id="teleShnFiles" style="color:var(--neon-yellow);">0 Fail</div>
+      <div class="tele-sub" id="teleShnSub">0 Game Titles • 0 Cheat Mods</div>
+    </div>
+
+    <div class="tele-card" id="cardFmtMC4" onclick="quickFormatFilter('MC4')">
+      <div class="tele-head"><span>FORMAT MC4</span><span class="fmt-badge fmt-MC4">MC4</span></div>
+      <div class="tele-main" id="teleMc4Files" style="color:#ff6eb5;">0 Fail</div>
+      <div class="tele-sub" id="teleMc4Sub">0 Titles (0 XML / 0 AES)</div>
+    </div>
+
+    <div class="tele-card" onclick="quickFormatFilter('ALL')">
+      <div class="tele-head"><span>INDIVIDUAL CHEAT CODES</span><span style="color:var(--neon-yellow);">MODS</span></div>
+      <div class="tele-main" id="teleTotalCheats" style="color:var(--neon-green);">0 Mods</div>
+      <div class="tele-sub" id="teleTotalFilesSub">0 Versi • 0 Fail Keseluruhan</div>
+    </div>
+  </section>
+
+  <section class="search-panel">
+    <div class="search-row">
+      <input
+        type="text"
+        id="searchInput"
+        class="search-input"
+        placeholder="Cari nama game, CUSA / PPSA ID, atau creator..."
+        oninput="onSearchInput()"
+      />
+      <select id="platformFilter" onchange="onFilterChange()">
+        <option value="ALL">Semua Konsol (PS4 + PS5)</option>
+        <option value="PS4">PS4 Sahaja (CUSA)</option>
+        <option value="PS5">PS5 Sahaja (PPSA)</option>
+      </select>
+      <select id="formatFilter" onchange="onFilterChange()">
+        <option value="ALL">Semua Format (JSON / SHN / MC4)</option>
+        <option value="JSON">JSON Sahaja</option>
+        <option value="SHN">SHN Sahaja</option>
+        <option value="MC4">MC4 Sahaja</option>
+      </select>
+    </div>
+
+    <div class="stats-strip">
+      <div class="filter-pills">
+        <button type="button" class="btn active" id="tabAll" onclick="setTab('ALL')">All Games</button>
+        <button type="button" class="btn btn-yellow" id="tabMatched" onclick="setTab('MATCHED')">Running & Matched</button>
+        <button type="button" class="btn btn-pink" id="tabFav" onclick="setTab('FAV')">Favorites</button>
+      </div>
+
+      <div class="live-filter-summary" id="liveFilterSummary">
+        Memaparkan: <b>0</b> Game • <b>0</b> Versi • <b>0</b> Fail • <b>0</b> Cheat Mods
+      </div>
+    </div>
+  </section>
+
+  <main class="workspace">
+    <div>
+      <section id="gamesGrid" class="games-grid"></section>
+      <div id="loadMoreWrap" style="text-align:center; margin-top:16px; display:none;">
+        <button type="button" class="btn btn-yellow" id="loadMoreBtn" onclick="loadMoreGames()" style="padding:10px 24px; font-size:0.9rem;">
+          Papar Lagi Game
+        </button>
+      </div>
+    </div>
+
+    <aside class="injector-panel">
+      <div class="injector-header">
+        <div class="injector-title" id="injTitle">Pilih Game & Versi</div>
+        <div class="injector-sub" id="injSub">Klik mana-mana versi pada kad untuk papar senarai cheat.</div>
+      </div>
+
+      <div id="sourceSelector" class="source-selector"></div>
+
+      <div id="cheatList" class="cheat-list">
+        <div style="color:var(--text-muted); font-size:0.84rem; text-align:center; padding:24px 0;">
+          Tiada fail cheat dipilih.
+        </div>
+      </div>
+
+      <div style="display:flex; gap:8px; margin-bottom:12px;">
+        <button type="button" class="btn btn-pink" style="flex:1;" onclick="injectSelectedCheats()">Re-Inject Active Cheats</button>
+        <button type="button" class="btn" onclick="disableAllActiveCheats()">Reset OFF</button>
+      </div>
+
+      <div class="hud-label" style="margin-bottom:4px;">Live WebRTE Console</div>
+      <div id="consoleBox" class="console-box"></div>
+    </aside>
+  </main>
+
+  <script>
+    var DB_NAME = 'PS4CyberTrainerBundledDB_v5';
+    var DB_VER = 1;
+    var PAGE_SIZE = 60;
+    var DEFAULT_BASE = 4194304; // 0x400000
+
+    var LOCAL_EXPLOITS = {
+      psfree: {
+        name: 'PSFree + Lapse (Kameleon Online)',
+        externalUrl: 'https://kmeps4.github.io/PSFree/'
+      },
+      webkitty: {
+        name: 'WebKitty (Local)',
+        localUrl: './webkittyjb/index.html'
+      }
+    };
+
+    var activeExploitUrl = '';
+
+    var heartSvg = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>';
+
+    var state = {
+      ps4Ip: localStorage.getItem('ps4_ip') || '127.0.0.1',
+      binPort: localStorage.getItem('ps4_bin_port') || '9090',
+      autoPoll: true,
+      pollTimer: null,
+      searchTimer: null,
+      visibleLimit: PAGE_SIZE,
+      tab: 'ALL',
+      numShards: 10,
+      globalStats: null,
+      favorites: new Set(JSON.parse(localStorage.getItem('ps4_favs') || '[]')),
+      installedVerMap: JSON.parse(localStorage.getItem('ps4_installed_vers') || '{}'),
+      running: {
+        connected: false,
+        pid: null,
+        processName: null,
+        cusa: null,
+        version: null,
+        baseAddress: DEFAULT_BASE,
+        mappings: []
+      },
+      gamesMap: new Map(),
+      loadedShards: new Map(),
+      localCheats: new Map(),
+      selectedFile: null,
+      activeMods: new Set()
+    };
+
+    document.getElementById('ps4IpInput').value = state.ps4Ip;
+    document.getElementById('binPortInput').value = state.binPort;
+
+    window.addEventListener('message', function (ev) {
+      if (ev && ev.data && ev.data.type === 'JB_DONE') {
+        sessionStorage.setItem('jbDone', '1');
+        window.jbCompleted = true;
+        var st = document.getElementById('webrteStatus');
+        if (st) st.textContent = 'JB Selesai — Klik WebRTE';
+        logMsg('Isyarat JB_DONE diterima. Sedia hantar WebRTE.bin.', 'log-ok');
+      }
+    });
+
+    document.getElementById('gamesGrid').addEventListener('click', function(ev) {
+      var pill = ev.target.closest('.ver-pill');
+      if (pill && pill.dataset.cusa && pill.dataset.ver !== undefined) {
+        selectTrainerVersion(pill.dataset.cusa, pill.dataset.ver);
+        return;
+      }
+      var fav = ev.target.closest('.fav-btn');
+      if (fav && fav.dataset.cusa) {
+        toggleFav(fav.dataset.cusa, ev);
+      }
+    });
+
+    document.getElementById('sourceSelector').addEventListener('click', function(ev) {
+      var btn = ev.target.closest('button[data-src-key]');
+      if (btn) {
+        selectTrainerVersion(btn.dataset.cusa, btn.dataset.ver, btn.dataset.srcKey);
+      }
+    });
+
+    function escHtml(s) {
+      var d = document.createElement('div');
+      d.textContent = String(s == null ? '' : s);
+      return d.innerHTML.replace(/"/g, '"');
+    }
+
+    function logMsg(msg, cls) {
+      var box = document.getElementById('consoleBox');
+      var time = new Date().toLocaleTimeString('en-GB', { hour12: false });
+      var line = document.createElement('div');
+      if (cls) line.className = cls;
+      line.textContent = '[' + time + '] ' + msg;
+      box.appendChild(line);
+      box.scrollTop = box.scrollHeight;
+    }
+
+    async function triggerWebRTE() {
+      var statusEl = document.getElementById('webrteStatus');
+      var ipInput = document.getElementById('ps4IpInput');
+      var portInput = document.getElementById('binPortInput');
+      var ps4Ip = (ipInput && ipInput.value.trim()) || state.ps4Ip || '';
+      var primaryPort = (portInput && portInput.value.trim()) || state.binPort || '9090';
+
+      var jbReady = Boolean(
+        sessionStorage.getItem('Exploit') === 'yes' ||
+        sessionStorage.getItem('jbDone') === '1' ||
+        window.jbCompleted === true
+      );
+
+      if (!jbReady) {
+        if (statusEl) statusEl.textContent = 'JB belum aktif — jalankan PSFree/WebKitty dulu';
+        logMsg('WebRTE disekat: jalankan JB dahulu sebelum ON WebRTE.', 'log-warn');
+        return;
+      }
+
+      if (!/^\d{1,3}(\.\d{1,3}){3}$/.test(ps4Ip)) {
+        if (statusEl) statusEl.textContent = 'IP PS4 tidak sah';
+        logMsg('Masukkan IP PS4 yang sah sebelum hantar WebRTE.bin.', 'log-warn');
+        return;
+      }
+
+      state.ps4Ip = ps4Ip;
+      localStorage.setItem('ps4_ip', ps4Ip);
+
+      var payloadUrl = './webkittyjb/include/payloads/Bins/WebRTE.bin';
+      if (statusEl) statusEl.textContent = 'Menghantar WebRTE.bin...';
+
+      try {
+        var res = await fetch(payloadUrl, { cache: 'no-store' });
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        var buf = await res.arrayBuffer();
+
+        var ports = [primaryPort, '9090', '9020'].filter(function(p, idx, arr) {
+          return p && arr.indexOf(p) === idx;
+        });
+        var sent = false;
+        for (var i = 0; i < ports.length; i++) {
+          try {
+            await fetch('http://' + ps4Ip + ':' + ports[i] + '/', {
+              method: 'POST',
+              body: buf,
+              mode: 'no-cors'
+            });
+            sent = true;
+            logMsg('WebRTE.bin dihantar ke ' + ps4Ip + ':' + ports[i], 'log-ok');
+            break;
+          } catch (_) {}
+        }
+
+        if (!sent) throw new Error('Tiada respon pada port ' + ports.join('/'));
+        if (statusEl) statusEl.textContent = 'WebRTE ON (' + ps4Ip + ')';
+        setTimeout(connectWebRTE, 2000);
+      } catch (err) {
+        if (statusEl) statusEl.textContent = 'Gagal hantar WebRTE';
+        logMsg('Ralat WebRTE: ' + err.message, 'log-err');
+      }
+    }
+
+    async function openLocalExploitRunner(key) {
+      var cfg = LOCAL_EXPLOITS && LOCAL_EXPLOITS[key];
+      if (!cfg) return;
+
+      if (cfg.externalUrl) {
+        logMsg('Redirect ke ' + cfg.externalUrl + '...', 'log-ok');
+        var win = window.open(cfg.externalUrl, '_blank', 'noopener,noreferrer');
+        if (!win) window.location.href = cfg.externalUrl;
+        return;
+      }
+
+      var drawer = document.getElementById('exploitDrawer');
+      var title = document.getElementById('exploitTitle');
+      var sub = document.getElementById('exploitSub');
+      var frame = document.getElementById('exploitFrame');
+
+      if (drawer) drawer.classList.add('open');
+      if (title) title.textContent = cfg.name || 'Local Exploit Runner';
+
+      try {
+        var check = await fetch(cfg.localUrl, { cache: 'no-store' });
+        if (!check.ok) throw new Error('HTTP ' + check.status);
+
+        activeExploitUrl = cfg.localUrl;
+        if (sub) sub.textContent = 'Menjalankan fail tempatan: ' + cfg.localUrl;
+        if (frame) {
+          frame.removeAttribute('srcdoc');
+          frame.src = cfg.localUrl;
+        }
+        logMsg('Memuatkan ' + cfg.name + ' daripada ' + cfg.localUrl, 'log-ok');
+      } catch (e) {
+        activeExploitUrl = '';
+        if (sub) sub.textContent = 'Fail exploit tempatan (' + cfg.localUrl + ') belum dijumpai dalam repo.';
+        if (frame) {
+          frame.removeAttribute('src');
+          var safeName = escHtml(cfg.name || 'Exploit');
+          var safeUrl = escHtml(cfg.localUrl || '');
+          frame.srcdoc =
+            '<!doctype html><html><body style="background:#06080e;color:#fcee0a;font-family:monospace;padding:20px;">' +
+            '<h3>' + safeName + ' — Fail Tempatan Tidak Ditemui</h3>' +
+            '<p style="color:#cbd5e1;margin-top:8px;">Pastikan <code>' + safeUrl + '</code> ada dalam repo.</p>' +
+            '</body></html>';
+        }
+        logMsg('Gagal buka ' + cfg.localUrl + ' (belum dimuat naik).', 'log-warn');
+      }
+    }
+
+    function openExploitFullTab() {
+      if (!activeExploitUrl) {
+        logMsg('Tiada fail exploit tempatan aktif untuk dibuka di tab penuh.', 'log-warn');
+        return;
+      }
+      window.open(activeExploitUrl, '_blank', 'noopener,noreferrer');
+    }
+
+    function closeExploitRunner() {
+      var drawer = document.getElementById('exploitDrawer');
+      var frame = document.getElementById('exploitFrame');
+      drawer.classList.remove('open');
+      frame.removeAttribute('src');
+      frame.removeAttribute('srcdoc');
+      activeExploitUrl = '';
+    }
+
+    function parseAddressNum(val) {
+      if (typeof val === 'number') return val;
+      var s = String(val || '').trim();
+      if (s.indexOf('0x') === 0 || s.indexOf('0X') === 0) return parseInt(s, 16) || 0;
+      return Number(s) || 0;
+    }
+
+    function openDB() {
+      return new Promise(function(resolve, reject) {
+        var req = indexedDB.open(DB_NAME, DB_VER);
+        req.onupgradeneeded = function(e) {
+          var db = e.target.result;
+          if (!db.objectStoreNames.contains('bundles')) {
+            db.createObjectStore('bundles', { keyPath: 'id' });
+          }
+        };
+        req.onsuccess = function() { resolve(req.result); };
+        req.onerror = function() { reject(req.error); };
+      });
+    }
+
+    function idbPutBundle(id, data) {
+      return openDB().then(function(db) {
+        return new Promise(function(resolve, reject) {
+          var tx = db.transaction('bundles', 'readwrite');
+          tx.objectStore('bundles').put({ id: id, data: data });
+          tx.oncomplete = function() { resolve(); };
+          tx.onerror = function() { reject(tx.error); };
+        });
+      }).catch(function() {});
+    }
+
+    function idbGetBundle(id) {
+      return openDB().then(function(db) {
+        return new Promise(function(resolve, reject) {
+          var tx = db.transaction('bundles', 'readonly');
+          var req = tx.objectStore('bundles').get(id);
+          req.onsuccess = function() { resolve(req.result ? req.result.data : null); };
+          req.onerror = function() { reject(req.error); };
+        });
+      }).catch(function() { return null; });
+    }
+
+    function idbCountCachedShards() {
+      return openDB().then(function(db) {
+        return new Promise(function(resolve) {
+          var tx = db.transaction('bundles', 'readonly');
+          var req = tx.objectStore('bundles').getAllKeys();
+          req.onsuccess = function() {
+            var keys = req.result || [];
+            resolve(keys.filter(function(k) { return String(k).indexOf('shard_') === 0; }).length);
+          };
+          req.onerror = function() { resolve(0); };
+        });
+      }).catch(function() { return 0; });
+    }
+
+    function normVer(v) {
+      if (!v) return '';
+      var clean = String(v).trim().replace(/^v/i, '');
+      if (/^\d\.\d+$/.test(clean)) clean = '0' + clean;
+      return clean;
+    }
+
+    function applyIndexMeta(meta) {
+      if (!meta || !Array.isArray(meta.games)) return;
+      state.gamesMap.clear();
+      state.numShards = meta.shards || 10;
+      state.globalStats = meta.stats || null;
+      if (meta.updated) document.getElementById('latestUpdateText').textContent = meta.updated;
+
+      var calcFmt = {
+        JSON: { files: 0, titles: new Set(), cheats: 0 },
+        SHN:  { files: 0, titles: new Set(), cheats: 0 },
+        MC4:  { files: 0, titles: new Set(), cheats: 0, readable: 0, encrypted: 0 }
+      };
+      var ps4Cnt = 0, ps5Cnt = 0, covCnt = 0, verCnt = 0, fileCnt = 0, cheatCnt = 0;
+
+      for (var i = 0; i < meta.games.length; i++) {
+        var g = meta.games[i];
+        var platform = g.platform || (String(g.id).indexOf('PPSA') === 0 ? 'PS5' : 'PS4');
+        if (platform === 'PS5') ps5Cnt++; else ps4Cnt++;
+        if (g.cover) covCnt++;
+
+        var vMap = new Map();
+        var vEntries = Object.entries(g.versions || {});
+        for (var j = 0; j < vEntries.length; j++) {
+          var ver = vEntries[j][0];
+          var vData = vEntries[j][1];
+          verCnt++;
+          var sources = [];
+          if (Array.isArray(vData)) {
+            sources = vData;
+          } else if (vData && Array.isArray(vData.formats)) {
+            sources = vData.formats.map(function(f) {
+              return { k: g.id + '_' + ver + '_' + f, f: f, c: vData.credits || '', m: 0, e: 0 };
+            });
+          }
+          for (var k = 0; k < sources.length; k++) {
+            var s = sources[k];
+            fileCnt++;
+            cheatCnt += (s.m || 0);
+            if (calcFmt[s.f]) {
+              calcFmt[s.f].files++;
+              calcFmt[s.f].titles.add(g.id);
+              calcFmt[s.f].cheats += (s.m || 0);
+              if (s.f === 'MC4') {
+                if (s.e) calcFmt.MC4.encrypted++; else calcFmt.MC4.readable++;
+              }
+            }
+          }
+          vMap.set(ver, sources);
+        }
+
+        state.gamesMap.set(g.id, {
+          id: g.id,
+          name: g.name || g.id,
+          platform: platform,
+          shard: g.shard != null ? g.shard : 0,
+          cover: g.cover != null ? g.cover : 1,
+          versions: vMap
+        });
+      }
+
+      if (!state.globalStats) {
+        state.globalStats = {
+          games: meta.games.length,
+          ps4_games: ps4Cnt,
+          ps5_games: ps5Cnt,
+          covers: covCnt,
+          versions: verCnt,
+          files: meta.total_files || fileCnt,
+          cheats: cheatCnt,
+          formats: {
+            JSON: { files: calcFmt.JSON.files, titles: calcFmt.JSON.titles.size, cheats: calcFmt.JSON.cheats },
+            SHN:  { files: calcFmt.SHN.files,  titles: calcFmt.SHN.titles.size,  cheats: calcFmt.SHN.cheats },
+            MC4:  { files: calcFmt.MC4.files,  titles: calcFmt.MC4.titles.size,  cheats: calcFmt.MC4.cheats, readable: calcFmt.MC4.readable, encrypted: calcFmt.MC4.encrypted }
+          }
+        };
+      }
+
+      renderTelemetryDashboard();
+    }
+
+    function renderTelemetryDashboard() {
+      var s = state.globalStats;
+      if (!s) return;
+
+      document.getElementById('teleTotalGames').textContent = (s.games || 0).toLocaleString() + ' Titles';
+      document.getElementById('telePlatformSub').textContent =
+        'PS4: ' + (s.ps4_games || 0).toLocaleString() + ' • PS5: ' + (s.ps5_games || 0).toLocaleString() + ' • Covers: ' + (s.covers || 0).toLocaleString();
+
+      var fj = (s.formats && s.formats.JSON) || { files: 0, titles: 0, cheats: 0 };
+      document.getElementById('teleJsonFiles').textContent = fj.files.toLocaleString() + ' Fail';
+      document.getElementById('teleJsonSub').textContent = fj.titles.toLocaleString() + ' Titles • ' + fj.cheats.toLocaleString() + ' Mods';
+
+      var fs = (s.formats && s.formats.SHN) || { files: 0, titles: 0, cheats: 0 };
+      document.getElementById('teleShnFiles').textContent = fs.files.toLocaleString() + ' Fail';
+      document.getElementById('teleShnSub').textContent = fs.titles.toLocaleString() + ' Titles • ' + fs.cheats.toLocaleString() + ' Mods';
+
+      var fm = (s.formats && s.formats.MC4) || { files: 0, titles: 0, readable: 0, encrypted: 0 };
+      document.getElementById('teleMc4Files').textContent = fm.files.toLocaleString() + ' Fail';
+      document.getElementById('teleMc4Sub').textContent =
+        fm.titles.toLocaleString() + ' Titles (' + (fm.readable || 0).toLocaleString() + ' XML / ' + (fm.encrypted || 0).toLocaleString() + ' AES)';
+
+      document.getElementById('teleTotalCheats').textContent = (s.cheats || 0).toLocaleString() + ' Mods';
+      document.getElementById('teleTotalFilesSub').textContent =
+        (s.versions || 0).toLocaleString() + ' Versi • ' + (s.files || 0).toLocaleString() + ' Fail';
+    }
+
+    async function ensureShardLoaded(shardIdx, forceNetwork) {
+      if (shardIdx === null || shardIdx === undefined || shardIdx < 0) return null;
+      if (!forceNetwork && state.loadedShards.has(shardIdx)) return state.loadedShards.get(shardIdx);
+
+      var idbKey = 'shard_' + shardIdx;
+      if (!forceNetwork) {
+        var fromIdb = await idbGetBundle(idbKey);
+        if (fromIdb) {
+          state.loadedShards.set(shardIdx, fromIdb);
+          return fromIdb;
+        }
+      }
+
+      var pad = String(shardIdx).padStart(2, '0');
+      var res = await fetch('./bundles/cheats_' + pad + '.json', forceNetwork ? { cache: 'no-cache' } : {});
+      if (!res.ok) throw new Error('HTTP ' + res.status + ' semasa muat cheats_' + pad + '.json');
+      var shardData = await res.json();
+      state.loadedShards.set(shardIdx, shardData);
+      idbPutBundle(idbKey, shardData);
+      return shardData;
+    }
+
+    async function preloadAllShardsBackground() {
+      var btn = document.getElementById('showAllBtn');
+      if (btn) btn.textContent = 'Loading Shards...';
+      for (var i = 0; i < state.numShards; i++) {
+        try { await ensureShardLoaded(i, false); } catch (e) {}
+      }
+      if (btn) btn.textContent = 'Show All Cheats';
+      logMsg('Semua ' + state.numShards + ' bundle cheat sudah dimuatkan ke memori.', 'log-ok');
+    }
+
+    async function showAllCheatsInDrawer() {
+      if (!state.selectedFile) {
+        await preloadAllShardsBackground();
+        var firstEntry = null;
+        state.loadedShards.forEach(function(shardData) {
+          if (!firstEntry) {
+            var vals = Object.values(shardData || {});
+            firstEntry = vals.find(function(e) { return !e.encryptedMc4 && e.mods && e.mods.length; }) || vals[0] || null;
+          }
+        });
+        if (firstEntry) {
+          state.selectedFile = firstEntry;
+          renderInjectorDrawer();
+        }
+        return;
+      }
+      renderInjectorDrawer();
+    }
+
+    function decodeBufferText(buffer) {
+      var bytes = new Uint8Array(buffer);
+      if (bytes.length >= 2 && bytes[0] === 0xFF && bytes[1] === 0xFE) return new TextDecoder('utf-16le').decode(bytes);
+      if (bytes.length >= 2 && bytes[0] === 0xFE && bytes[1] === 0xFF) return new TextDecoder('utf-16be').decode(bytes);
+      return new TextDecoder('utf-8').decode(bytes);
+    }
+
+    function parseLocalCheatBuffer(filename, arrayBuffer, seq) {
+      var base = filename.split('/').pop();
+      var format = base.split('.').pop().toUpperCase();
+      var m = base.match(/((?:CUSA|PPSA)\d{5})[_-]v?([0-9.]+)/i);
+      var fbId = m ? m[1].toUpperCase() : 'CUSA00000';
+      var fbVer = m ? normVer(m[2]) : '01.00';
+      var rawText = decodeBufferText(arrayBuffer).trim();
+
+      if (format === 'JSON' || rawText.indexOf('{') === 0) {
+        var data = JSON.parse(rawText.replace(/,\s*([\]}])/g, '$1'));
+        var id = (data.id || fbId).toUpperCase();
+        var version = normVer(data.version || fbVer);
+        return {
+          key: 'LOCAL_' + id + '_' + version + '_JSON_' + seq,
+          id: id, name: data.name || id, version: version,
+          process: data.process || 'eboot.bin', format: 'JSON', encryptedMc4: false,
+          credits: Array.isArray(data.credits) ? data.credits.join(', ') : (data.credits || 'Unknown'),
+          mods: (data.mods || []).map(function(mod) {
+            return {
+              name: mod.name || 'Unnamed Cheat',
+              type: mod.type || 'checkbox',
+              memory: (mod.memory || []).map(function(mem) {
+                return {
+                  section: Number(mem.section || 0),
+                  offset: String(mem.offset || '0').replace(/^0x/i, ''),
+                  on: String(mem.on || '').replace(/[^0-9a-fA-F]/g, ''),
+                  off: String(mem.off || '').replace(/[^0-9a-fA-F]/g, '')
+                };
+              })
+            };
+          })
+        };
+      }
+
+      if (rawText.indexOf('<') === 0) {
+        var doc = new DOMParser().parseFromString(rawText, 'text/xml');
+        var tr = doc.querySelector('Trainer');
+        if (tr) {
+          var id2 = (tr.getAttribute('Cusa') || fbId).toUpperCase();
+          var ver2 = normVer(tr.getAttribute('Version') || fbVer);
+          return {
+            key: 'LOCAL_' + id2 + '_' + ver2 + '_' + format + '_' + seq,
+            id: id2, name: tr.getAttribute('Game') || id2, version: ver2,
+            process: tr.getAttribute('Process') || 'eboot.bin', format: format, encryptedMc4: false,
+            credits: tr.getAttribute('Moder') || 'Unknown',
+            mods: Array.from(doc.querySelectorAll('Cheat')).map(function(ch) {
+              return {
+                name: ch.getAttribute('Text') || 'Unnamed Cheat',
+                type: 'checkbox',
+                memory: Array.from(ch.querySelectorAll('Cheatline')).map(function(cl) {
+                  return {
+                    section: Number((cl.querySelector('Section') && cl.querySelector('Section').textContent) || 0),
+                    offset: ((cl.querySelector('Offset') && cl.querySelector('Offset').textContent) || '0').trim().replace(/^0x/i, ''),
+                    on: ((cl.querySelector('ValueOn') && cl.querySelector('ValueOn').textContent) || '').replace(/[^0-9a-fA-F]/g, ''),
+                    off: ((cl.querySelector('ValueOff') && cl.querySelector('ValueOff').textContent) || '').replace(/[^0-9a-fA-F]/g, '')
+                  };
+                })
+              };
+            })
+          };
+        }
+      }
+
+      return {
+        key: 'LOCAL_' + fbId + '_' + fbVer + '_MC4_' + seq,
+        id: fbId, name: fbId, version: fbVer, process: 'eboot.bin',
+        format: 'MC4', encryptedMc4: true, credits: 'MC4 Binary', mods: []
+      };
+    }
+
+    async function importLocalFiles(fileList) {
+      if (!fileList || !fileList.length) return;
+      var valid = Array.from(fileList).filter(function(f) { return /\.(json|shn|mc4)$/i.test(f.name); });
+      var ok = 0;
+      for (var i = 0; i < valid.length; i++) {
+        try {
+          var buf = await valid[i].arrayBuffer();
+          var entry = parseLocalCheatBuffer(valid[i].name, buf, ok);
+          state.localCheats.set(entry.key, entry);
+          if (!state.gamesMap.has(entry.id)) {
+            state.gamesMap.set(entry.id, {
+              id: entry.id, name: entry.name,
+              platform: entry.id.indexOf('PPSA') === 0 ? 'PS5' : 'PS4',
+              shard: -1, cover: 0, versions: new Map()
+            });
+          }
+          var g = state.gamesMap.get(entry.id);
+          if (entry.name && entry.name !== entry.id) g.name = entry.name;
+          if (!g.versions.has(entry.version)) g.versions.set(entry.version, []);
+          g.versions.get(entry.version).push({
+            k: entry.key, f: entry.format, c: entry.credits,
+            m: entry.mods.length, e: entry.encryptedMc4 ? 1 : 0
+          });
+          ok++;
+        } catch (e) {}
+      }
+      logMsg('Berjaya import ' + ok + ' fail tempatan.', 'log-ok');
+      renderGames();
+    }
+
+    function getRteBase() {
+      state.ps4Ip = document.getElementById('ps4IpInput').value.trim() || '127.0.0.1';
+      localStorage.setItem('ps4_ip', state.ps4Ip);
+      return 'http://' + state.ps4Ip + ':771';
+    }
+
+    async function rteFetch(path, timeoutMs) {
+      var ctrl = new AbortController();
+      var t = setTimeout(function() { ctrl.abort(); }, timeoutMs || 2800);
+      try {
+        var res = await fetch(getRteBase() + path, { method: 'GET', cache: 'no-store', signal: ctrl.signal });
+        clearTimeout(t);
+        var txt = await res.text();
+        try { return JSON.parse(txt); } catch (e) { return txt; }
+      } catch (err) {
+        clearTimeout(t);
+        throw err;
+      }
+    }
+
+    async function connectWebRTE() {
+      try {
+        var list = await rteFetch('/list');
+        state.running.connected = true;
+        document.getElementById('rteDot').classList.add('ok');
+        document.getElementById('rteStatusText').textContent = 'Connected (' + state.ps4Ip + ':771)';
+        await detectRunningProcess(list);
+      } catch (e) {
+        var wasConnected = state.running.connected;
+        state.running.connected = false;
+        state.running.pid = null;
+        state.running.cusa = null;
+        document.getElementById('rteDot').classList.remove('ok');
+        document.getElementById('rteStatusText').textContent = 'Offline / Port 771 Tidak Aktif';
+        updateRunningHud();
+        if (wasConnected) renderGames();
+      }
+    }
+
+    async function detectRunningProcess(procList) {
+      if (!Array.isArray(procList)) return;
+      var gameProc = procList.find(function(p) {
+        return p.name && (
+          p.name.toLowerCase() === 'eboot.bin' ||
+          (p.name.toLowerCase().slice(-4) === '.elf' && p.name.indexOf('Sce') !== 0)
+        );
+      });
+
+      if (!gameProc) {
+        var hadCusa = Boolean(state.running.cusa);
+        state.running.pid = null;
+        state.running.cusa = null;
+        updateRunningHud();
+        if (hadCusa) renderGames();
+        return;
+      }
+
+      var pid = gameProc.pid;
+      var info = await rteFetch('/info?pid=' + pid);
+      var rawInfoStr = typeof info === 'string' ? info : JSON.stringify(info);
+      var cusaMatch = rawInfoStr.match(/((?:CUSA|PPSA)\d{5})/i);
+      var detectedCusa = cusaMatch ? cusaMatch[1].toUpperCase() : null;
+
+      var detectedVer = null;
+      if (info && typeof info === 'object') {
+        detectedVer = info.version || info.app_ver || info.appVer || null;
+      }
+      if (!detectedVer && detectedCusa && state.installedVerMap[detectedCusa]) {
+        detectedVer = state.installedVerMap[detectedCusa];
+      }
+
+      var baseAddr = DEFAULT_BASE;
+      var mappings = [];
+      try {
+        var mapRes = await rteFetch('/mapping?pid=' + pid);
+        if (Array.isArray(mapRes) && mapRes.length > 0) {
+          mappings = mapRes;
+          var execSeg = mapRes.find(function(m) {
+            return (m.name && m.name.toLowerCase().indexOf('executable') !== -1) ||
+              (m.name && m.name.toLowerCase().indexOf('eboot') !== -1) ||
+              (m.prot && String(m.prot).indexOf('x') !== -1);
+          }) || mapRes[0];
+          var startVal = execSeg.start != null ? execSeg.start : (execSeg.address != null ? execSeg.address : execSeg.base);
+          if (startVal !== undefined) baseAddr = parseAddressNum(startVal);
+        }
+      } catch (e) {}
+
+      var changed = state.running.cusa !== detectedCusa || state.running.pid !== pid;
+      state.running.pid = pid;
+      state.running.processName = gameProc.name;
+      state.running.cusa = detectedCusa;
+      state.running.version = detectedVer ? normVer(detectedVer) : state.running.version;
+      state.running.baseAddress = baseAddr;
+      state.running.mappings = mappings;
+
+      if (state.running.version) document.getElementById('runningVerInput').value = state.running.version;
+      updateRunningHud();
+
+      if (changed && detectedCusa) {
+        logMsg('Auto-Detected: ' + detectedCusa + ' (PID ' + pid + ')', 'log-ok');
+        renderGames();
+        if (state.running.version && state.gamesMap.get(detectedCusa) && state.gamesMap.get(detectedCusa).versions.has(state.running.version)) {
+          selectTrainerVersion(detectedCusa, state.running.version);
+        }
+      }
+    }
+
+    function manualVersionSync(val) {
+      var clean = normVer(val);
+      state.running.version = clean || null;
+      if (state.running.cusa && clean) {
+        state.installedVerMap[state.running.cusa] = clean;
+        localStorage.setItem('ps4_installed_vers', JSON.stringify(state.installedVerMap));
+        logMsg('Installed version ditetapkan: ' + state.running.cusa + ' -> v' + clean, 'log-ok');
+        if (state.gamesMap.get(state.running.cusa) && state.gamesMap.get(state.running.cusa).versions.has(clean)) {
+          selectTrainerVersion(state.running.cusa, clean);
+        }
+      }
+      updateRunningHud();
+      renderGames();
+    }
+
+    function updateRunningHud() {
+      var el = document.getElementById('runningGameText');
+      if (!state.running.cusa) {
+        el.textContent = state.running.connected ? 'Idle (Tiada Game Berjalan)' : 'None Running';
+        return;
+      }
+      var gObj = state.gamesMap.get(state.running.cusa);
+      var gameName = gObj ? gObj.name : 'Unknown Title';
+      var verLabel = state.running.version ? 'v' + state.running.version : 'Set Installed Ver';
+      el.textContent = state.running.cusa + ' — ' + gameName + ' (' + verLabel + ')';
+    }
+
+    function hexToBase64(hexStr) {
+      var clean = hexStr.replace(/[^0-9a-fA-F]/g, '');
+      var bytes = new Uint8Array(clean.length / 2);
+      for (var i = 0; i < bytes.length; i++) bytes[i] = parseInt(clean.substr(i * 2, 2), 16);
+      var bin = '';
+      for (var j = 0; j < bytes.length; j++) bin += String.fromCharCode(bytes[j]);
+      return btoa(bin);
+    }
+
+    function resolveTargetAddress(memLine) {
+      var offStr = String(memLine.offset || '0').replace(/^0x/i, '');
+      var offset = parseInt(offStr, 16) || 0;
+      var base = state.running.baseAddress || DEFAULT_BASE;
+      if (memLine.section > 0 && state.running.mappings && state.running.mappings[memLine.section]) {
+        var seg = state.running.mappings[memLine.section];
+        var segStart = parseAddressNum(seg.start != null ? seg.start : (seg.address || 0));
+        return segStart + offset;
+      }
+      if (offset >= DEFAULT_BASE && base === DEFAULT_BASE) return offset;
+      return base + offset;
+    }
+
+    async function toggleCheatMod(modIndex, enable) {
+      var file = state.selectedFile;
+      if (!file) return;
+      var mod = file.mods[modIndex];
+      if (!mod) return;
+
+      if (!state.running.connected || !state.running.pid) {
+        logMsg('Gagal inject "' + mod.name + '": WebRTE belum bersambung.', 'log-err');
+        renderInjectorDrawer();
+        return;
+      }
+      if (state.running.cusa && state.running.cusa !== file.id) {
+        logMsg('Disekat! Game aktif (' + state.running.cusa + ') tak sama dengan cheat (' + file.id + ').', 'log-err');
+        renderInjectorDrawer();
+        return;
+      }
+      if (state.running.version && state.running.version !== file.version) {
+        var ok = confirm('AMARAN: Versi game (' + state.running.version + ') tak sama dengan cheat (' + file.version + '). Teruskan?');
+        if (!ok) { renderInjectorDrawer(); return; }
+      }
+
+      var pid = state.running.pid;
+      var modKey = file.key + '::' + modIndex;
+      try {
+        await rteFetch('/pause?pid=' + pid);
+        for (var i = 0; i < mod.memory.length; i++) {
+          var line = mod.memory[i];
+          var hexPayload = enable ? line.on : line.off;
+          if (!hexPayload) continue;
+          var addrDec = String(resolveTargetAddress(line));
+          var b64Data = hexToBase64(hexPayload);
+          await rteFetch('/write?pid=' + pid + '&address=' + addrDec + '&data=' + encodeURIComponent(b64Data));
+        }
+        await rteFetch('/resume?pid=' + pid);
+
+        if (enable) state.activeMods.add(modKey);
+        else state.activeMods.delete(modKey);
+
+        var statusStr = enable ? 'ENABLED' : 'DISABLED';
+        var msgB64 = btoa(unescape(encodeURIComponent('[Trainer] ' + mod.name + ': ' + statusStr)));
+        rteFetch('/notify?mType=222&message=' + encodeURIComponent(msgB64)).catch(function() {});
+        logMsg(statusStr + ': ' + mod.name + ' (' + file.id + ' v' + file.version + ')', 'log-ok');
+      } catch (err) {
+        await rteFetch('/resume?pid=' + pid).catch(function() {});
+        logMsg('Ralat tulis memori: ' + err.message, 'log-err');
+      }
+      renderInjectorDrawer();
+    }
+
+    async function injectSelectedCheats() {
+      if (!state.selectedFile) return;
+      for (var i = 0; i < state.selectedFile.mods.length; i++) {
+        if (state.activeMods.has(state.selectedFile.key + '::' + i)) await toggleCheatMod(i, true);
+      }
+    }
+
+    async function disableAllActiveCheats() {
+      if (!state.selectedFile) return;
+      for (var i = 0; i < state.selectedFile.mods.length; i++) {
+        if (state.activeMods.has(state.selectedFile.key + '::' + i)) await toggleCheatMod(i, false);
+      }
+    }
+
+    async function sendWebrtePayload(fw) {
+      var ip = document.getElementById('ps4IpInput').value.trim() || '127.0.0.1';
+      var port = document.getElementById('binPortInput').value.trim() || '9090';
+      state.ps4Ip = ip;
+      state.binPort = port;
+      localStorage.setItem('ps4_ip', ip);
+      localStorage.setItem('ps4_bin_port', port);
+
+      var candidates = [
+        './webkittyjb/include/payloads/Bins/WebRTE.bin',
+        './payloads/webrte_' + fw + '.bin'
+      ];
+      logMsg('Menghantar payload WebRTE (FW ' + fw + ') ke ' + ip + ':' + port + '...', 'log-warn');
+      try {
+        var buf = null;
+        var usedUrl = '';
+        for (var i = 0; i < candidates.length; i++) {
+          var res = await fetch(candidates[i], { cache: 'no-store' });
+          if (res.ok) {
+            buf = await res.arrayBuffer();
+            usedUrl = candidates[i];
+            break;
+          }
+        }
+        if (!buf) throw new Error('Fail WebRTE.bin tidak dijumpai');
+        await fetch('http://' + ip + ':' + port + '/', { method: 'POST', mode: 'no-cors', body: buf });
+        logMsg('Payload ' + usedUrl + ' dihantar!', 'log-ok');
+        var st = document.getElementById('webrteStatus');
+        if (st) st.textContent = 'WebRTE ON (' + ip + ')';
+        setTimeout(connectWebRTE, 2500);
+      } catch (err) {
+        logMsg('Gagal hantar payload: ' + err.message, 'log-err');
+      }
+    }
+
+    async function cacheAllOffline() {
+      var wrap = document.getElementById('cacheProgressWrap');
+      var bar = document.getElementById('cacheProgressBar');
+      var txt = document.getElementById('cacheProgressText');
+      wrap.style.display = 'block';
+
+      try {
+        var cache = ('caches' in window) ? await caches.open('ps4-cyber-trainer-v5') : null;
+        if (cache) await cache.addAll(['./', './index.html', './sw.js', './version.json', './bundles/index_meta.json']).catch(function() {});
+
+        var totalSteps = state.numShards + 1;
+        var metaRes = await fetch('./bundles/index_meta.json', { cache: 'no-cache' });
+        if (!metaRes.ok) throw new Error('index_meta.json tidak dijumpai.');
+        var meta = await metaRes.json();
+        await idbPutBundle('meta', meta);
+
+        for (var i = 0; i < state.numShards; i++) {
+          var pad = String(i).padStart(2, '0');
+          var url = './bundles/cheats_' + pad + '.json';
+          var sRes = await fetch(url, { cache: 'no-cache' });
+          if (sRes.ok) {
+            if (cache) await cache.put(url, sRes.clone());
+            var shardJson = await sRes.json();
+            state.loadedShards.set(i, shardJson);
+            await idbPutBundle('shard_' + i, shardJson);
+          }
+          var pct = Math.round(((i + 2) / totalSteps) * 100);
+          bar.style.width = pct + '%';
+          txt.textContent = 'Offline Caching Bundle: ' + (i + 1) + ' / ' + state.numShards + ' (' + pct + '%)';
+        }
+
+        var totalF = (state.globalStats && state.globalStats.files) || 0;
+        document.getElementById('cacheStatusText').textContent = '100% CACHED OFFLINE (' + totalF.toLocaleString() + ' Fail)';
+        logMsg('Semua ' + state.numShards + ' bundle siap di-cache offline!', 'log-ok');
+      } catch (err) {
+        logMsg('Ralat Offline Cache: ' + err.message, 'log-err');
+      } finally {
+        setTimeout(function() { wrap.style.display = 'none'; }, 1800);
+      }
+    }
+
+    function quickFormatFilter(fmt) {
+      document.getElementById('formatFilter').value = fmt;
+      onFilterChange();
+    }
+
+    function syncFormatCardsHighlight() {
+      var fmt = document.getElementById('formatFilter').value;
+      ['ALL', 'JSON', 'SHN', 'MC4'].forEach(function(k) {
+        var el = document.getElementById('cardFmt' + k);
+        if (el) el.classList.toggle('active-filter', fmt === k);
+      });
+    }
+
+    function onSearchInput() {
+      clearTimeout(state.searchTimer);
+      state.searchTimer = setTimeout(function() {
+        state.visibleLimit = PAGE_SIZE;
+        renderGames();
+      }, 150);
+    }
+
+    function onFilterChange() {
+      state.visibleLimit = PAGE_SIZE;
+      syncFormatCardsHighlight();
+      renderGames();
+    }
+
+    function loadMoreGames() {
+      state.visibleLimit += PAGE_SIZE;
+      renderGames();
+    }
+
+    function setTab(tabName) {
+      state.tab = tabName;
+      state.visibleLimit = PAGE_SIZE;
+      ['tabAll', 'tabMatched', 'tabFav'].forEach(function(id) { document.getElementById(id).classList.remove('active'); });
+      if (tabName === 'ALL') document.getElementById('tabAll').classList.add('active');
+      if (tabName === 'MATCHED') document.getElementById('tabMatched').classList.add('active');
+      if (tabName === 'FAV') document.getElementById('tabFav').classList.add('active');
+      renderGames();
+    }
+
+    function toggleFav(cusa, ev) {
+      if (ev) ev.stopPropagation();
+      if (state.favorites.has(cusa)) state.favorites.delete(cusa);
+      else state.favorites.add(cusa);
+      localStorage.setItem('ps4_favs', JSON.stringify(Array.from(state.favorites)));
+      renderGames();
+    }
+
+    function findEntryInShard(shardData, cusa, ver, targetSrc) {
+      if (!shardData) return null;
+      if (targetSrc && shardData[targetSrc.k]) return shardData[targetSrc.k];
+      var allVals = Object.values(shardData);
+      if (targetSrc && targetSrc.f) {
+        var byFmt = allVals.find(function(e) { return e.id === cusa && e.version === ver && e.format === targetSrc.f && !e.encryptedMc4; })
+          || allVals.find(function(e) { return e.id === cusa && e.version === ver && e.format === targetSrc.f; });
+        if (byFmt) return byFmt;
+      }
+      return allVals.find(function(e) { return e.id === cusa && e.version === ver && !e.encryptedMc4; })
+        || allVals.find(function(e) { return e.id === cusa && e.version === ver; })
+        || null;
+    }
+
+    async function selectTrainerVersion(cusa, ver, specificKey) {
+      var game = state.gamesMap.get(cusa);
+      if (!game || !game.versions.has(ver)) return;
+      var sources = game.versions.get(ver);
+
+      var targetSrc = specificKey ? sources.find(function(s) { return s.k === specificKey; }) : null;
+      if (!targetSrc) {
+        var readable = sources.filter(function(s) { return !s.e; }).sort(function(a, b) { return (b.m || 0) - (a.m || 0); });
+        targetSrc = readable[0] || sources[0];
+      }
+      if (!targetSrc) return;
+
+      document.getElementById('injTitle').textContent = game.name + ' (' + cusa + ' v' + ver + ')';
+      document.getElementById('injSub').textContent = 'Memuatkan senarai cheat dari bundle #' + game.shard + '...';
+      document.getElementById('cheatList').innerHTML =
+        '<div style="color:var(--neon-blue); font-size:0.84rem; text-align:center; padding:24px 0;">Memuatkan senarai cheat...</div>';
+
+      var entry = state.localCheats.get(targetSrc.k);
+      if (!entry && game.shard >= 0) {
+        try {
+          var shardData = await ensureShardLoaded(game.shard, false);
+          entry = findEntryInShard(shardData, cusa, ver, targetSrc);
+          if (!entry) {
+            shardData = await ensureShardLoaded(game.shard, true);
+            entry = findEntryInShard(shardData, cusa, ver, targetSrc);
+          }
+        } catch (err) {
+          logMsg('Gagal buka shard #' + game.shard + ': ' + err.message, 'log-err');
+          document.getElementById('cheatList').innerHTML =
+            '<div style="color:#ff4d6d; font-size:0.82rem; padding:14px;">Gagal memuatkan bundle #' + game.shard + ': ' + escHtml(err.message) + '</div>';
+          return;
+        }
+      }
+
+      if (entry) {
+        state.selectedFile = entry;
+        renderGames();
+        renderInjectorDrawer();
+      } else {
+        logMsg('Data cheat tidak dijumpai untuk ' + cusa + ' v' + ver + '.', 'log-warn');
+        document.getElementById('cheatList').innerHTML =
+          '<div style="color:var(--neon-yellow); font-size:0.82rem; padding:14px;">Tiada entri dijumpai untuk ' + escHtml(cusa) + ' v' + escHtml(ver) + '.</div>';
+      }
+    }
+
+    function renderInjectorDrawer() {
+      var titleEl = document.getElementById('injTitle');
+      var subEl = document.getElementById('injSub');
+      var srcEl = document.getElementById('sourceSelector');
+      var listEl = document.getElementById('cheatList');
+      var file = state.selectedFile;
+      if (!file) return;
+
+      titleEl.textContent = file.name + ' (' + file.id + ' v' + file.version + ')';
+      subEl.textContent = 'Format: ' + file.format + ' • ' + file.mods.length + ' Cheat Codes • Process: ' + file.process + ' • Credits: ' + file.credits;
+
+      var gObj = state.gamesMap.get(file.id);
+      var sources = (gObj && gObj.versions.get(file.version)) || [];
+      if (sources.length > 1) {
+        srcEl.innerHTML = sources.map(function(s, idx) {
+          var active = s.k === file.key ? 'btn-yellow' : '';
+          var creatorShort = (s.c && s.c !== 'Unknown' && s.c !== 'MC4 Binary') ? (' • ' + escHtml(s.c.slice(0, 16))) : (' #' + (idx + 1));
+          var cntTxt = s.e ? 'AES' : (s.m + 'c');
+          return '<button type="button" class="btn ' + active + '" data-cusa="' + escHtml(file.id) + '" data-ver="' + escHtml(file.version) + '" data-src-key="' + escHtml(s.k) + '">' +
+            escHtml(s.f) + creatorShort + ' (' + cntTxt + ')</button>';
+        }).join('');
+      } else {
+        srcEl.innerHTML = '';
+      }
+
+      if (file.encryptedMc4) {
+        listEl.innerHTML =
+          '<div style="padding:14px; border:1px dashed var(--neon-pink); border-radius:6px; font-size:0.82rem; color:#fda4af;">' +
+          'Fail <b>.MC4</b> ini berenkripsi AES. Pilih sumber <b>JSON</b> atau <b>SHN</b> di atas jika ada.' +
+          '</div>';
+        return;
+      }
+
+      listEl.innerHTML = file.mods.map(function(mod, idx) {
+        var modKey = file.key + '::' + idx;
+        var isChecked = state.activeMods.has(modKey);
+        var firstOff = (mod.memory && mod.memory[0] && mod.memory[0].offset) || '0';
+        return '<div class="cheat-item ' + (isChecked ? 'active' : '') + '">' +
+          '<div><div class="cheat-name">' + escHtml(mod.name) + '</div>' +
+          '<div class="cheat-meta">' + (mod.memory ? mod.memory.length : 0) + ' patch • +0x' + escHtml(String(firstOff).toUpperCase()) + '</div></div>' +
+          '<label class="switch"><input type="checkbox" ' + (isChecked ? 'checked' : '') + ' onchange="toggleCheatMod(' + idx + ', this.checked)" />' +
+          '<span class="slider"></span></label></div>';
+      }).join('');
+    }
+
+    function renderGames() {
+      var q = document.getElementById('searchInput').value.trim().toLowerCase();
+      var fmtFilter = document.getElementById('formatFilter').value;
+      var platFilter = document.getElementById('platformFilter').value;
+      var grid = document.getElementById('gamesGrid');
+      var moreWrap = document.getElementById('loadMoreWrap');
+      var moreBtn = document.getElementById('loadMoreBtn');
+
+      var matchGames = 0, matchVersions = 0, matchFiles = 0, matchCheats = 0;
+      var filtered = [];
+
+      state.gamesMap.forEach(function(game) {
+        if (platFilter !== 'ALL' && game.platform !== platFilter) return;
+
+        var formatsSet = new Set();
+        var creditsConcat = '';
+        var gFiles = 0, gCheats = 0;
+
+        game.versions.forEach(function(sources) {
+          for (var i = 0; i < sources.length; i++) {
+            var s = sources[i];
+            formatsSet.add(s.f);
+            creditsConcat += ' ' + (s.c || '');
+            if (fmtFilter === 'ALL' || s.f === fmtFilter) {
+              gFiles++;
+              gCheats += (s.m || 0);
+            }
+          }
+        });
+
+        if (fmtFilter !== 'ALL' && !formatsSet.has(fmtFilter)) return;
+        if (q && game.name.toLowerCase().indexOf(q) === -1 && game.id.toLowerCase().indexOf(q) === -1 && creditsConcat.toLowerCase().indexOf(q) === -1) return;
+
+        var isCusaRunning = (state.running.cusa === game.id);
+        var isExactMatch = isCusaRunning && Boolean(state.running.version) && game.versions.has(state.running.version);
+
+        if (state.tab === 'FAV' && !state.favorites.has(game.id)) return;
+        if (state.tab === 'MATCHED' && !isExactMatch) return;
+
+        matchGames++;
+        matchVersions += game.versions.size;
+        matchFiles += gFiles;
+        matchCheats += gCheats;
+
+        filtered.push({ game: game, formatsSet: formatsSet, isCusaRunning: isCusaRunning, isExactMatch: isExactMatch, gFiles: gFiles, gCheats: gCheats });
+      });
+
+      document.getElementById('liveFilterSummary').innerHTML =
+        'Memaparkan: <b>' + matchGames.toLocaleString() + '</b> Game • <b>' + matchVersions.toLocaleString() + '</b> Versi • ' +
+        '<b>' + matchFiles.toLocaleString() + '</b> Fail • <b>' + matchCheats.toLocaleString() + '</b> Cheat Mods';
+
+      filtered.sort(function(a, b) {
+        if (a.isExactMatch !== b.isExactMatch) return (b.isExactMatch ? 1 : 0) - (a.isExactMatch ? 1 : 0);
+        if (a.isCusaRunning !== b.isCusaRunning) return (b.isCusaRunning ? 1 : 0) - (a.isCusaRunning ? 1 : 0);
+        return a.game.name.localeCompare(b.game.name);
+      });
+
+      var slice = filtered.slice(0, state.visibleLimit);
+      var cardsHtml = slice.map(function(item) {
+        var game = item.game;
+        var formatsSet = item.formatsSet;
+        var isCusaRunning = item.isCusaRunning;
+        var isExactMatch = item.isExactMatch;
+        var gFiles = item.gFiles;
+        var gCheats = item.gCheats;
+
+        var statusBanner = '';
+        if (isExactMatch) {
+          statusBanner = '<div class="match-banner"><span>RUNNING & VERSION MATCHED</span><span>v' + escHtml(state.running.version) + '</span></div>';
+        } else if (isCusaRunning) {
+          var runVerTxt = state.running.version ? ('v' + escHtml(state.running.version) + ' tiada') : 'Set Installed Ver';
+          statusBanner = '<div class="mismatch-banner">CUSA Sama (' + escHtml(game.id) + ') • Version Tak Match (' + runVerTxt + ')</div>';
+        }
+
+        var verArr = Array.from(game.versions.entries()).sort(function(a, b) { return a[0].localeCompare(b[0]); });
+        var versionPills = verArr.map(function(pair) {
+          var ver = pair[0];
+          var sources = pair[1];
+          var isSelected = state.selectedFile && state.selectedFile.id === game.id && state.selectedFile.version === ver;
+          var isVerMatched = isExactMatch && ver === state.running.version;
+          var isVerMismatch = isCusaRunning && (!state.running.version || ver !== state.running.version);
+
+          var cls = 'ver-pill';
+          if (isSelected) cls += ' selected';
+          if (isVerMatched) cls += ' ver-matched';
+          else if (isVerMismatch) cls += ' ver-mismatch';
+
+          var maxMods = sources.reduce(function(mx, s) { return Math.max(mx, s.m || 0); }, 0);
+          var cntSpan = maxMods > 0 ? ('<span class="ver-cnt">(' + maxMods + ')</span>') : '';
+          var label = isVerMatched ? ('v' + escHtml(ver) + ' ★') : ('v' + escHtml(ver));
+          return '<button type="button" class="' + cls + '" data-cusa="' + escHtml(game.id) + '" data-ver="' + escHtml(ver) + '">' + label + cntSpan + '</button>';
+        }).join('');
+
+        var fmtBadges = Array.from(formatsSet).map(function(f) { return '<span class="fmt-badge fmt-' + f + '">' + f + '</span>'; }).join('');
+        var isFav = state.favorites.has(game.id);
+        var imgTag = game.cover ? ('<img loading="lazy" src="./covers/' + game.id + '.jpg" alt="' + game.id + '" onerror="this.remove();" />') : '';
+
+        return '<article class="game-card ' + (isExactMatch ? 'card-matched' : '') + '">' +
+          statusBanner +
+          '<div class="card-top"><div class="cover-box">' + imgTag +
+          '<div class="cyber-fallback-cover"><span class="fb-plat ' + (game.platform === 'PS5' ? 'ps5' : '') + '">' + game.platform + '</span>' +
+          '<span class="fb-title">' + escHtml(game.name) + '</span><span class="fb-id">' + game.id + '</span></div></div>' +
+          '<div class="card-meta"><div class="game-title"><span>' + escHtml(game.name) + '</span>' +
+          '<button type="button" class="fav-btn ' + (isFav ? 'active' : '') + '" data-cusa="' + escHtml(game.id) + '" title="Favorite">' + heartSvg + '</button></div>' +
+          '<div class="meta-tags-row"><span class="plat-tag ' + game.platform + '">' + game.platform + '</span><span class="cusa-tag">' + game.id + '</span></div>' +
+          '<div class="card-counts-line">' + game.versions.size + ' Versi • ' + gFiles + ' Fail • <b>' + gCheats + ' Cheats</b></div>' +
+          '<div class="fmt-badges">' + fmtBadges + '</div></div></div>' +
+          '<div class="versions-wrap">' + versionPills + '</div></article>';
+      });
+
+      grid.innerHTML = cardsHtml.length
+        ? cardsHtml.join('')
+        : '<div style="grid-column:1/-1; text-align:center; padding:36px; color:var(--text-muted);">Tiada game sepadan dengan carian / tapisan.</div>';
+
+      if (filtered.length > state.visibleLimit) {
+        moreWrap.style.display = 'block';
+        moreBtn.textContent = 'Papar Lagi (' + state.visibleLimit + ' / ' + filtered.length.toLocaleString() + ' Game)';
+      } else {
+        moreWrap.style.display = 'none';
+      }
+    }
+
+    function toggleAutoPoll() {
+      state.autoPoll = !state.autoPoll;
+      var btn = document.getElementById('autoPollBtn');
+      btn.textContent = 'Auto: ' + (state.autoPoll ? 'ON' : 'OFF');
+      btn.classList.toggle('active', state.autoPoll);
+    }
+
+    async function boot() {
+      if ('serviceWorker' in navigator && location.protocol === 'https:') {
+        navigator.serviceWorker.register('./sw.js', { scope: './' }).then(function(reg) {
+          reg.update();
+          if (reg.active) reg.active.postMessage({ type: 'CHECK_UPDATE' });
+        }).catch(function() {});
+
+        navigator.serviceWorker.addEventListener('message', function(ev) {
+          if (ev.data && ev.data.type === 'CACHE_UPDATED') {
+            logMsg('Cache dikemas kini ke versi ' + ev.data.version, 'log-ok');
+          }
+        });
+      }
+      syncFormatCardsHighlight();
+
+      var loadedMeta = false;
+      try {
+        var res = await fetch('./bundles/index_meta.json', { cache: 'no-cache' });
+        if (res.ok) {
+          var meta = await res.json();
+          applyIndexMeta(meta);
+          await idbPutBundle('meta', meta);
+          loadedMeta = true;
+          logMsg('Katalog v5 aktif: ' + meta.games.length.toLocaleString() + ' game (' + (meta.total_files || 0).toLocaleString() + ' fail).', 'log-ok');
+        }
+      } catch (e) {}
+
+      if (!loadedMeta) {
+        var cachedMeta = await idbGetBundle('meta');
+        if (cachedMeta) {
+          applyIndexMeta(cachedMeta);
+          loadedMeta = true;
+          logMsg('Dimuatkan katalog offline daripada IndexedDB.', 'log-ok');
+        }
+      }
+
+      var cachedShards = await idbCountCachedShards();
+      var totalF = (state.globalStats && state.globalStats.files) || 0;
+      if (cachedShards >= state.numShards && state.numShards > 0) {
+        document.getElementById('cacheStatusText').textContent = '100% OFFLINE READY (' + totalF.toLocaleString() + ' Fail)';
+      } else if (cachedShards > 0) {
+        document.getElementById('cacheStatusText').textContent = 'Partial Cache (' + cachedShards + '/' + state.numShards + ' Bundle)';
+      } else {
+        document.getElementById('cacheStatusText').textContent = 'Online (Klik Cache Semua Offline)';
+      }
+
+      renderGames();
+      connectWebRTE();
+      state.pollTimer = setInterval(function() {
+        if (state.autoPoll) connectWebRTE();
+      }, 4000);
+
+      if (loadedMeta) {
+        setTimeout(function() { preloadAllShardsBackground(); }, 600);
+      }
+    }
+
+    boot();
+  </script>
+</body>
+</html>
